@@ -1,0 +1,12 @@
+范围,交付内容,来源或制作方式,外部素材,许可依据或核验入口,署名
+01_project/meridian.blend,四位角色与动作 两车 一壶 四镜头 峡谷地形与材质,本片新制 AI 辅助程序建模及关键帧,无,原生数据块与 audit.py 可核对,PaperGrid AI Studio 可选
+01_project/meridian.blend,车体数字与字母,Blender 内置 Bfont,无独立字体文件,随制作软件提供的内置功能,不单独分发
+02_assets 与 03_cache,内嵌数据与缓存说明,本件编写,无,可在重开工程后重查,可选
+04_render,360 帧 PNG 与 render.json,从本件原生工程渲染,无,源工程与每帧摘要对应,可选
+06_audio,四路效果与立体声总线,foley.py 合成的脉冲 噪声 摩擦与碰撞,无,声效源程序及可复核采样数,可选
+05_edit 与 07_output,剪辑脚本和 15 秒成片,逐帧图与立体声总线,无,分镜表及帧序列核对,可选
+08_preview,低码率分镜 联系表 比对图,来自交付帧与独立复渲,无,repeat.json,可选
+其他文件,离线审片页 文档 原生检查与媒体验证,本件 AI 辅助编写,无,源代码与 SHA256SUMS.txt,可选
+工具,生成式 AI,用于编程 设计与检查,无第三方素材文件,https://openai.com/policies/terms-of-use/,适用条款见 chain.md
+工具,Blender 4.5.18 LTS 及 Cycles,建模 渲染和复核,软件不随件分发,使用已安装的工具,不另行许可工具
+工具,Python 3.12.10 NumPy 2.5.2 SciPy 1.18.1 FFmpeg 9.0,数据处理 声效合成与编码,软件不随件分发,在自备环境内调用,不另行许可工具

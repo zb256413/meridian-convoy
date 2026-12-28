@@ -1,0 +1,239 @@
+{
+  "project": "Meridian / 热风传递",
+  "language": "zh-Hans",
+  "by": "PaperGrid AI Studio",
+  "type": "animated short",
+  "created_with_ai": true,
+  "logline": "两辆越野车在沙漠公路并行，乘客从一扇车窗向另一扇车窗抛接一只水壶。",
+  "master": "01_project/meridian.blend",
+  "edit": "05_edit/assembly.py",
+  "mix": "06_audio/print.wav",
+  "output": "07_output/meridian.mp4",
+  "preview": "index.html",
+  "timeline": {
+    "from": 1,
+    "to_inclusive": 360,
+    "count": 360,
+    "frames_per_second": 24,
+    "seconds": 15.0,
+    "metric": true,
+    "unit_scale": 1.0,
+    "camera_cuts": [
+      {
+        "id": "S01",
+        "camera": "S01 / Rendezvous",
+        "first": "1",
+        "last_incl": "84",
+        "frames": "84",
+        "seconds": "3.500",
+        "tc_in": "00:00:00:00",
+        "tc_out_exclusive": "00:00:03:12",
+        "mid_floor": "42",
+        "recheck": "42",
+        "path": "04_render/S01/MR_####.png",
+        "action": "两车合流 下降向左移到橙车前侧",
+        "sound": "双引擎与错时避震"
+      },
+      {
+        "id": "S02",
+        "camera": "S02 / The offer",
+        "first": "85",
+        "last_incl": "174",
+        "frames": "90",
+        "seconds": "3.750",
+        "tc_in": "00:00:03:12",
+        "tc_out_exclusive": "00:00:07:06",
+        "mid_floor": "129",
+        "recheck": "116",
+        "path": "04_render/S02/MR_####.png",
+        "action": "绕到橙车乘客窗外 抬壶摇晃再向下蓄力",
+        "sound": "帽扣轻碰与水声"
+      },
+      {
+        "id": "S03",
+        "camera": "S03 / Crossing",
+        "first": "175",
+        "last_incl": "264",
+        "frames": "90",
+        "seconds": "3.750",
+        "tc_in": "00:00:07:06",
+        "tc_out_exclusive": "00:00:11:00",
+        "mid_floor": "219",
+        "recheck": "211",
+        "path": "04_render/S03/MR_####.png",
+        "action": "双人同框 202 离手 211 过中点 220 握住并下沉卸力",
+        "sound": "左至右的风切与手套接触"
+      },
+      {
+        "id": "S04",
+        "camera": "S04 / Salute",
+        "first": "265",
+        "last_incl": "360",
+        "frames": "96",
+        "seconds": "4.000",
+        "tc_in": "00:00:11:00",
+        "tc_out_exclusive": "00:00:15:00",
+        "mid_floor": "312",
+        "recheck": "305",
+        "path": "04_render/S04/MR_####.png",
+        "action": "蓝车乘客抬壶致意 镜头后退升高恢复双车",
+        "sound": "水晃动 发动机渐近再渐远"
+      }
+    ]
+  },
+  "animation": {
+    "actor_bones": {
+      "A": 27,
+      "B": 27,
+      "G1": 17,
+      "G2": 17
+    },
+    "prop": "P  Solar canteen",
+    "release": 202,
+    "peak": 211,
+    "catch": 220,
+    "flight_seconds": 0.75,
+    "curve": "sampled ballistic segment, 9.81 m/s^2, one revolution"
+  },
+  "pipeline": {
+    "render": {
+      "backend": "OPTIX",
+      "denoise": "OPENIMAGEDENOISE",
+      "engine": "CYCLES",
+      "look": "AgX - Medium High Contrast",
+      "minimum": 32,
+      "project_sha256": "a2ccdda6c3f8a41133d4ac310b612f7b7e2ee0aefa12170e213d014860e020d7",
+      "raster": [
+        1920,
+        816
+      ],
+      "samples": 96,
+      "shutter": 0.158,
+      "software": "4.5.18 LTS",
+      "threshold": 0.0195,
+      "view": "AgX"
+    },
+    "native_default_device": "CPU",
+    "files": "04_render/Sxx/MR_####.png",
+    "channels": "RGB 16-bit",
+    "frame_log": "04_render/render.json",
+    "stems": [
+      "06_audio/motor.wav",
+      "06_audio/gravel.wav",
+      "06_audio/air.wav",
+      "06_audio/flask.wav"
+    ],
+    "sample_rate": 48000,
+    "audio_frames": 720000,
+    "encode": "libx264 High / AAC stereo",
+    "frameshifts": 0,
+    "external_assets": [],
+    "linked_libraries": [],
+    "simulation_caches": [],
+    "required_scene_plugins": [],
+    "optional_tools": {
+      "encode": "Python 3.11+ and FFmpeg with libx264",
+      "check": "Python 3.11+, FFmpeg, ffprobe",
+      "sound_design": "NumPy 2.5.2, SciPy 1.18.1"
+    }
+  },
+  "verification": {
+    "native": "01_project/audit.py",
+    "media": "05_edit/verify.py",
+    "results": "verification.txt",
+    "independent_rerenders": [
+      {
+        "shot": "S01",
+        "frame": 42,
+        "source_sha256": "23f42a835aae2fa3e052bdd1438ada7d64ab55242ac69c07d6672ec6ef011923",
+        "repeat_sha256": "9481f3d4c6a91d2ea5a81460276a221129a850436b3e185c2803042c8309b77c",
+        "peak": 14,
+        "mse": 0.01806577,
+        "psnr_db": 113.7609,
+        "equal_pixels": false,
+        "equal_png": false
+      },
+      {
+        "shot": "S02",
+        "frame": 116,
+        "source_sha256": "960a06f29cf9c31e4f7fe6dd3d1c604a852d9c7583368764977ee947c0d70693",
+        "repeat_sha256": "9584da0e35fe215e399e1018adc3a380abe1d62561c92156ab7bb6203f2a794d",
+        "peak": 1,
+        "mse": 0.01400697,
+        "psnr_db": 114.86602,
+        "equal_pixels": false,
+        "equal_png": false
+      },
+      {
+        "shot": "S03",
+        "frame": 211,
+        "source_sha256": "943bd5c5f367d4af95eba8b80124cd7571aadbfd6c476bae33a58e085e4031cf",
+        "repeat_sha256": "c74d892dc6b3532b95b67a46999d02dcdbfdd41628f8c07436817bccaab24e6d",
+        "peak": 1,
+        "mse": 0.014441,
+        "psnr_db": 114.73349,
+        "equal_pixels": false,
+        "equal_png": false
+      },
+      {
+        "shot": "S04",
+        "frame": 305,
+        "source_sha256": "a46a5c57b06f107249f62f759ca3040cd3856440d791b025ab2d735abbde90f6",
+        "repeat_sha256": "21c7f5d1eb27c8fd56ee9c3878db64365ac80bd1bc30a6018c10fa4e5650c068",
+        "peak": 28,
+        "mse": 0.02125077,
+        "psnr_db": 113.05572,
+        "equal_pixels": false,
+        "equal_png": false
+      }
+    ],
+    "list": "SHA256SUMS.txt",
+    "check": "05_edit/integrity.py"
+  },
+  "rights": {
+    "author_credit": "PaperGrid AI Studio (optional)",
+    "source": "AI-assisted project-specific modeling, animation, code, sound effects and renders. No acquired assets.",
+    "license": "依平台《服务条款》第 6 条，悬赏款支付后，本单交付成果中依法可转让的知识产权归发单方，交付方不另行保留该成果的权利。用途限制与适用条件见 rights/chain.md。",
+    "terms": "rights/chain.md",
+    "asset_register": "rights/asset_register.csv",
+    "attachment_draft": "rights/annex.md"
+  },
+  "directories": {
+    "01_project": {
+      "files": 2,
+      "bytes": 5605069
+    },
+    "02_assets": {
+      "files": 1,
+      "bytes": 975
+    },
+    "03_cache": {
+      "files": 1,
+      "bytes": 851
+    },
+    "04_render": {
+      "files": 361,
+      "bytes": 2429857591
+    },
+    "05_edit": {
+      "files": 4,
+      "bytes": 17706
+    },
+    "06_audio": {
+      "files": 6,
+      "bytes": 14408698
+    },
+    "07_output": {
+      "files": 1,
+      "bytes": 19953470
+    },
+    "08_preview": {
+      "files": 15,
+      "bytes": 4824708
+    },
+    "rights": {
+      "files": 3,
+      "bytes": 5830
+    }
+  }
+}

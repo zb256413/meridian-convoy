@@ -1,0 +1,46 @@
+[
+  {
+    "shot": "S01",
+    "frame": 42,
+    "source_sha256": "23f42a835aae2fa3e052bdd1438ada7d64ab55242ac69c07d6672ec6ef011923",
+    "repeat_sha256": "9481f3d4c6a91d2ea5a81460276a221129a850436b3e185c2803042c8309b77c",
+    "peak": 14,
+    "mse": 0.01806577,
+    "psnr_db": 113.7609,
+    "equal_pixels": false,
+    "equal_png": false
+  },
+  {
+    "shot": "S02",
+    "frame": 116,
+    "source_sha256": "960a06f29cf9c31e4f7fe6dd3d1c604a852d9c7583368764977ee947c0d70693",
+    "repeat_sha256": "9584da0e35fe215e399e1018adc3a380abe1d62561c92156ab7bb6203f2a794d",
+    "peak": 1,
+    "mse": 0.01400697,
+    "psnr_db": 114.86602,
+    "equal_pixels": false,
+    "equal_png": false
+  },
+  {
+    "shot": "S03",
+    "frame": 211,
+    "source_sha256": "943bd5c5f367d4af95eba8b80124cd7571aadbfd6c476bae33a58e085e4031cf",
+    "repeat_sha256": "c74d892dc6b3532b95b67a46999d02dcdbfdd41628f8c07436817bccaab24e6d",
+    "peak": 1,
+    "mse": 0.014441,
+    "psnr_db": 114.73349,
+    "equal_pixels": false,
+    "equal_png": false
+  },
+  {
+    "shot": "S04",
+    "frame": 305,
+    "source_sha256": "a46a5c57b06f107249f62f759ca3040cd3856440d791b025ab2d735abbde90f6",
+    "repeat_sha256": "21c7f5d1eb27c8fd56ee9c3878db64365ac80bd1bc30a6018c10fa4e5650c068",
+    "peak": 28,
+    "mse": 0.02125077,
+    "psnr_db": 113.05572,
+    "equal_pixels": false,
+    "equal_png": false
+  }
+]

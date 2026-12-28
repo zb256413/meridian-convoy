@@ -1,0 +1,3621 @@
+{
+  "frames": {
+    "0001": {
+      "bytes": 7178513,
+      "camera": "S01 / Rendezvous",
+      "frame": 1,
+      "idat_sha256": "f333756ccff4b1f31f5b4247149d1b362e836bf27c5acda63f3d21c5fc8d2c5e",
+      "path": "S01/MR_0001.png",
+      "seconds": 14.296,
+      "sha256": "678770d394dbd8f57a8c2eaaded1b06101dee1a369ca37f014fee9845a64d129",
+      "shot": "S01"
+    },
+    "0002": {
+      "bytes": 7181396,
+      "camera": "S01 / Rendezvous",
+      "frame": 2,
+      "idat_sha256": "395b10cf601596ac804cc2435a60a96de7ac2076b28c9914854e7af934e3a977",
+      "path": "S01/MR_0002.png",
+      "seconds": 13.094,
+      "sha256": "8080606e5800a25738b068e5b989fc4b3eb653f44f1afbebb0cd998e2e79aff6",
+      "shot": "S01"
+    },
+    "0003": {
+      "bytes": 7182751,
+      "camera": "S01 / Rendezvous",
+      "frame": 3,
+      "idat_sha256": "cc11eb20508a1f85340fc9c326f397871c18c7199d3954116941912bba732472",
+      "path": "S01/MR_0003.png",
+      "seconds": 12.985,
+      "sha256": "7c1295fac0499a55d2691683e9e0070c5e4fdfb1fb38e6b5f4b9fd891a62c1ef",
+      "shot": "S01"
+    },
+    "0004": {
+      "bytes": 7184704,
+      "camera": "S01 / Rendezvous",
+      "frame": 4,
+      "idat_sha256": "b51f92030d0b09dec8bc05fb28f08930f62a96b8e6ce476609b84df1deebefb9",
+      "path": "S01/MR_0004.png",
+      "seconds": 12.954,
+      "sha256": "fa29c9390e98fd70d799b11a906f7a29efdaab8348e700c3fc8cc26b1b0415b0",
+      "shot": "S01"
+    },
+    "0005": {
+      "bytes": 7185109,
+      "camera": "S01 / Rendezvous",
+      "frame": 5,
+      "idat_sha256": "6366ecbd450691dc94b3616294906f926546fd92293bf459cb29bd0e28e0f5e9",
+      "path": "S01/MR_0005.png",
+      "seconds": 13.125,
+      "sha256": "7f6418289205a994ddfb08fdeefa490814bf6439732b82bc7a3b8df5c41b294d",
+      "shot": "S01"
+    },
+    "0006": {
+      "bytes": 7183241,
+      "camera": "S01 / Rendezvous",
+      "frame": 6,
+      "idat_sha256": "6f0b2cae29f290c284b4b6212a07e302bbc0f459f35b9d53bac067627553b396",
+      "path": "S01/MR_0006.png",
+      "seconds": 13.047,
+      "sha256": "edd8bbf6b48487701263f738253f35f27872551655e94243cea42ac51d96dea0",
+      "shot": "S01"
+    },
+    "0007": {
+      "bytes": 7182912,
+      "camera": "S01 / Rendezvous",
+      "frame": 7,
+      "idat_sha256": "f96a7359b5411b54155dbe90212cb7e981ec55571e4df0d6c84f88320fd13319",
+      "path": "S01/MR_0007.png",
+      "seconds": 13.094,
+      "sha256": "9201bf180dbf10cc9c3f88cd8695867b42db4ce307359be2d35be3562eacf868",
+      "shot": "S01"
+    },
+    "0008": {
+      "bytes": 7177556,
+      "camera": "S01 / Rendezvous",
+      "frame": 8,
+      "idat_sha256": "4b81bd273cbfe2d3d4e68f4af5ea62b3862422ec1d0c1476064571046b2f90e8",
+      "path": "S01/MR_0008.png",
+      "seconds": 13.187,
+      "sha256": "80a069f2ae693a86246a155368ad6e05e316a9c0dd43ca340d79a44c5f67184d",
+      "shot": "S01"
+    },
+    "0009": {
+      "bytes": 7176194,
+      "camera": "S01 / Rendezvous",
+      "frame": 9,
+      "idat_sha256": "823d68d2c001b64972a71aa2a413aaecf7bfb6a5d1eb8add79c04d8e3bf0bd3e",
+      "path": "S01/MR_0009.png",
+      "seconds": 13.172,
+      "sha256": "7397b679575494c67996b4c92d5135049e981f795685e7b4c44942993c4c0afc",
+      "shot": "S01"
+    },
+    "0010": {
+      "bytes": 7174936,
+      "camera": "S01 / Rendezvous",
+      "frame": 10,
+      "idat_sha256": "d262efb0a60e1fffe59a86d44d51b96740ba4f4c0d00f30d202cd0b101bc66ad",
+      "path": "S01/MR_0010.png",
+      "seconds": 13.219,
+      "sha256": "55a1f2281f910f49bc0fca2c28d60c7004533a3261fdeb6368a4f7521eacfb5c",
+      "shot": "S01"
+    },
+    "0011": {
+      "bytes": 7170851,
+      "camera": "S01 / Rendezvous",
+      "frame": 11,
+      "idat_sha256": "5433b88f64e6d793f1ca5b5ce00dbaa7fa4a4c6475d8fd8283b7bd85fad2d49e",
+      "path": "S01/MR_0011.png",
+      "seconds": 13.078,
+      "sha256": "d426036206333e1ec33d6006fb59c2d512a1919f1e422dc66da935a2251451ca",
+      "shot": "S01"
+    },
+    "0012": {
+      "bytes": 7169953,
+      "camera": "S01 / Rendezvous",
+      "frame": 12,
+      "idat_sha256": "34c8051b5694332a847d5b9fa1a2808c55375dead291d6efe4ccc187bdd6fa8f",
+      "path": "S01/MR_0012.png",
+      "seconds": 13.219,
+      "sha256": "e2e4b6e7b5895e0c67d11600f456b0c513ce5df1f45aa146058bf7c5497a9648",
+      "shot": "S01"
+    },
+    "0013": {
+      "bytes": 7163549,
+      "camera": "S01 / Rendezvous",
+      "frame": 13,
+      "idat_sha256": "1432fc617265bb63c896e958b623f01fad241f71fad309b8e96963796d679a4d",
+      "path": "S01/MR_0013.png",
+      "seconds": 13.125,
+      "sha256": "30474e2227bf86d8de703ee54cb877bcff76ae5aa7ccba8979a7d24430d0f6da",
+      "shot": "S01"
+    },
+    "0014": {
+      "bytes": 7161515,
+      "camera": "S01 / Rendezvous",
+      "frame": 14,
+      "idat_sha256": "977245fce1f2b6d27f71e2a5b044912d0f7d555eddb4695912f1da556445a77d",
+      "path": "S01/MR_0014.png",
+      "seconds": 12.954,
+      "sha256": "09bd546b03b879fc80915a5e7554b414e01bcd3267ed7ce83d603ae0e967ca1b",
+      "shot": "S01"
+    },
+    "0015": {
+      "bytes": 7158771,
+      "camera": "S01 / Rendezvous",
+      "frame": 15,
+      "idat_sha256": "19798056579259c968215eb2b91b06e7af8bb08c3c8a573b8ef0724e6e85306b",
+      "path": "S01/MR_0015.png",
+      "seconds": 12.938,
+      "sha256": "27f9a4a8b1f6e86858b05d85bf7b4f51ddcebb44163a8598941f7b7ee641d78e",
+      "shot": "S01"
+    },
+    "0016": {
+      "bytes": 7149148,
+      "camera": "S01 / Rendezvous",
+      "frame": 16,
+      "idat_sha256": "085a1ae41d9d58b51677b4c56600eb3ab7c0a3c584a92bc3708a51a9ca5b3536",
+      "path": "S01/MR_0016.png",
+      "seconds": 12.969,
+      "sha256": "6140e20c1fbd2276c5022e46599d4dc4d6ed4d4e380439923f4e6f04e5f7eaf7",
+      "shot": "S01"
+    },
+    "0017": {
+      "bytes": 7146285,
+      "camera": "S01 / Rendezvous",
+      "frame": 17,
+      "idat_sha256": "fa08cba64351adcc3b06e7e48b9b45f0e7c842b7de9660653042624bd7a5481f",
+      "path": "S01/MR_0017.png",
+      "seconds": 13.047,
+      "sha256": "30ab5add7a327133be0771a7145dcff16c73b4d1946bbaac7ff867ef29dd8311",
+      "shot": "S01"
+    },
+    "0018": {
+      "bytes": 7142491,
+      "camera": "S01 / Rendezvous",
+      "frame": 18,
+      "idat_sha256": "18a2370ad973bf7a28e1a2d881b0c860e346488cae2c5df6ee14d61954936053",
+      "path": "S01/MR_0018.png",
+      "seconds": 13.047,
+      "sha256": "cd1d5f43c1cb4e186ef11734c3160e75a48f0c2b9f0807b9f29306d5d16c8df6",
+      "shot": "S01"
+    },
+    "0019": {
+      "bytes": 7141124,
+      "camera": "S01 / Rendezvous",
+      "frame": 19,
+      "idat_sha256": "655fb3b6ccad7d9ebfb848d5ffab3f21c71545acbaf788d86aa42d4e4addccf4",
+      "path": "S01/MR_0019.png",
+      "seconds": 13.14,
+      "sha256": "9381498bfc4ee9a047008dad1db49d7821c3398275e4f1250700a2d3373de701",
+      "shot": "S01"
+    },
+    "0020": {
+      "bytes": 7135474,
+      "camera": "S01 / Rendezvous",
+      "frame": 20,
+      "idat_sha256": "4a303c6957e6a9379e38bc35f1d8d52dd88abbdb4e3c7835e9ac0b375620cb9b",
+      "path": "S01/MR_0020.png",
+      "seconds": 13.094,
+      "sha256": "4f02eefed52f0ffd50ddfc355af9765d613f829447d207f09038baebeb7e3ec6",
+      "shot": "S01"
+    },
+    "0021": {
+      "bytes": 7130384,
+      "camera": "S01 / Rendezvous",
+      "frame": 21,
+      "idat_sha256": "77aa1d59131d0a79c841c292157b01ea3d535071953e1a3e976284d28fe87a89",
+      "path": "S01/MR_0021.png",
+      "seconds": 12.985,
+      "sha256": "14c9415bc65f944a29e747f436cd85ebb5247af828ed28e9409bf7daf07331a4",
+      "shot": "S01"
+    },
+    "0022": {
+      "bytes": 7125177,
+      "camera": "S01 / Rendezvous",
+      "frame": 22,
+      "idat_sha256": "84188ef6e297501e79ea54189c60b15d2cc11f29d7e7686addfd7551b52b6fb8",
+      "path": "S01/MR_0022.png",
+      "seconds": 13.235,
+      "sha256": "1d07c5385dae70e85387c06996ee8cfbd59f6f9c0d13d97c01f0528dca72a8af",
+      "shot": "S01"
+    },
+    "0023": {
+      "bytes": 7113217,
+      "camera": "S01 / Rendezvous",
+      "frame": 23,
+      "idat_sha256": "391f91550d700203f190b163c8b6cac0e443f8170fade34668be684db4764f10",
+      "path": "S01/MR_0023.png",
+      "seconds": 12.937,
+      "sha256": "296eb6cfab4ba98dd4fa5850983800c59f6455c20fa0549a48ddefe368245f82",
+      "shot": "S01"
+    },
+    "0024": {
+      "bytes": 7107321,
+      "camera": "S01 / Rendezvous",
+      "frame": 24,
+      "idat_sha256": "b2dc7d76c1eeea027d811e5b49845a1c016342edaea0fbdfa4e0f79ffea75168",
+      "path": "S01/MR_0024.png",
+      "seconds": 12.844,
+      "sha256": "756a10020974679766cf7d8cd31da65b0dfaa98f64f6c51128a5771193252235",
+      "shot": "S01"
+    },
+    "0025": {
+      "bytes": 7091789,
+      "camera": "S01 / Rendezvous",
+      "frame": 25,
+      "idat_sha256": "9e9d1204a3aca71794b70f918750cd48be36f2df20587bb815e93fd115106207",
+      "path": "S01/MR_0025.png",
+      "seconds": 12.985,
+      "sha256": "b5606f25c5beecf05ca761452675ded642d983ac3cbf8ffea6439d3fca8290a6",
+      "shot": "S01"
+    },
+    "0026": {
+      "bytes": 7077659,
+      "camera": "S01 / Rendezvous",
+      "frame": 26,
+      "idat_sha256": "45671b5222f7d966014571f19157e35ae2c131b9f3909d4f1db0375e094e1bc7",
+      "path": "S01/MR_0026.png",
+      "seconds": 12.938,
+      "sha256": "2e5fa64d8b811315196399f3dfedde5e9ee18e893c75d7b48f7a04b047efeaa3",
+      "shot": "S01"
+    },
+    "0027": {
+      "bytes": 7067608,
+      "camera": "S01 / Rendezvous",
+      "frame": 27,
+      "idat_sha256": "72ededb6319839377bf21ae08ea0dcb1556ee3ba2f6545cbdaaab226519836e5",
+      "path": "S01/MR_0027.png",
+      "seconds": 12.984,
+      "sha256": "a8b9d40383129d1163516c8623810c50b9e171df26aa57f4068cf60a1eedcf24",
+      "shot": "S01"
+    },
+    "0028": {
+      "bytes": 7059183,
+      "camera": "S01 / Rendezvous",
+      "frame": 28,
+      "idat_sha256": "e2e8fe389295efcffea09bcb21c8f96d962c29badb6e7065d5c99b8ddb00bfc5",
+      "path": "S01/MR_0028.png",
+      "seconds": 12.828,
+      "sha256": "8a9b30b8d563dae219ddfa807dcc44e6fcac888edf656ba70b9b9accd4f1000e",
+      "shot": "S01"
+    },
+    "0029": {
+      "bytes": 7049813,
+      "camera": "S01 / Rendezvous",
+      "frame": 29,
+      "idat_sha256": "84b794afc083e62042d39054737ee713fc7bf24ddf9d045cc1326c5d4c482a9c",
+      "path": "S01/MR_0029.png",
+      "seconds": 12.969,
+      "sha256": "20e645d64318782336141b457bdb38de8b3b86cc8b0274be2f6d1806f7ea624d",
+      "shot": "S01"
+    },
+    "0030": {
+      "bytes": 7040429,
+      "camera": "S01 / Rendezvous",
+      "frame": 30,
+      "idat_sha256": "e4b380a17a0c28f3b467e2bed4e7bf9f5db93259df26a397b3f127e98615feff",
+      "path": "S01/MR_0030.png",
+      "seconds": 12.984,
+      "sha256": "d3ba200f334f372386410be3d26d01b26eb7751c359a9aaa6e3d06e7703ed103",
+      "shot": "S01"
+    },
+    "0031": {
+      "bytes": 7026020,
+      "camera": "S01 / Rendezvous",
+      "frame": 31,
+      "idat_sha256": "7e60195239a19fd6b58579766a1e395ac7d2828e49f52fd2a59b9bd198c15aa7",
+      "path": "S01/MR_0031.png",
+      "seconds": 12.89,
+      "sha256": "620f78091f5031c7e06fde4769f8cbab396084c52bb739a9ac6f349faaa87e2b",
+      "shot": "S01"
+    },
+    "0032": {
+      "bytes": 6997040,
+      "camera": "S01 / Rendezvous",
+      "frame": 32,
+      "idat_sha256": "9e47d344255386d4245690fb939a9405514ab4a7de2d16b53ea229bf6b9a29c7",
+      "path": "S01/MR_0032.png",
+      "seconds": 12.766,
+      "sha256": "f9611174da7e9a0d1063e77b0a2620962b8ccc19a6417fc33265e2e118fdc9bd",
+      "shot": "S01"
+    },
+    "0033": {
+      "bytes": 6967462,
+      "camera": "S01 / Rendezvous",
+      "frame": 33,
+      "idat_sha256": "ad05c083129ecdc4b0ecfe5a538b7c2d668ea80fc17ce551445a796f20015183",
+      "path": "S01/MR_0033.png",
+      "seconds": 12.719,
+      "sha256": "cd24315bfc71dd2a3e528ad4a3a1dc1234902f2c10bc162069c5ffbf8efaa484",
+      "shot": "S01"
+    },
+    "0034": {
+      "bytes": 6927973,
+      "camera": "S01 / Rendezvous",
+      "frame": 34,
+      "idat_sha256": "e46dbf9700ccf5f3973fd0bdb0cb11f4260b9624fff8eacc9450acaa3ca6098f",
+      "path": "S01/MR_0034.png",
+      "seconds": 12.75,
+      "sha256": "f6acf86d7a644e6d352854694f13f49d3b3b503db945377a4c4f21016eb27914",
+      "shot": "S01"
+    },
+    "0035": {
+      "bytes": 6887357,
+      "camera": "S01 / Rendezvous",
+      "frame": 35,
+      "idat_sha256": "e79e5a41181e2cfd0eb1913dfbd7e8d6af396cc6279c62b96cfc757fb663bbf5",
+      "path": "S01/MR_0035.png",
+      "seconds": 12.781,
+      "sha256": "0fa7139876e6de6ca7c3032f36e32196df85201994298ace2db2c76238323459",
+      "shot": "S01"
+    },
+    "0036": {
+      "bytes": 6843369,
+      "camera": "S01 / Rendezvous",
+      "frame": 36,
+      "idat_sha256": "5223034fdc6c0c062570d599e50f55d8481ec8ab6afabc19602acde8a712f981",
+      "path": "S01/MR_0036.png",
+      "seconds": 12.859,
+      "sha256": "24497ecc0dac84415f87d0f43755f6fdc6cb76dcb3a8af565da43d96034e78ca",
+      "shot": "S01"
+    },
+    "0037": {
+      "bytes": 6796693,
+      "camera": "S01 / Rendezvous",
+      "frame": 37,
+      "idat_sha256": "d7f0ce41b5064b6eb6b9a9b071ddb00204446919e551386a1a706a6b5c166550",
+      "path": "S01/MR_0037.png",
+      "seconds": 12.531,
+      "sha256": "f937a4607fc8b9299a8995a60b28ea04785f438b02d215bd6f6b54a6bcaf83b9",
+      "shot": "S01"
+    },
+    "0038": {
+      "bytes": 6755217,
+      "camera": "S01 / Rendezvous",
+      "frame": 38,
+      "idat_sha256": "dc3b956fe2aea90f592bc26384233c770a413034a910d366fb4e697803b0bbc0",
+      "path": "S01/MR_0038.png",
+      "seconds": 12.609,
+      "sha256": "09a9291bd80cc540b1f99e5de5170e0371e74fb295fc52aecd16279be720138d",
+      "shot": "S01"
+    },
+    "0039": {
+      "bytes": 6715202,
+      "camera": "S01 / Rendezvous",
+      "frame": 39,
+      "idat_sha256": "658d868a276910c1d1f86679ae75c2e6206cb5a643c820c3ed9362a99daae3ea",
+      "path": "S01/MR_0039.png",
+      "seconds": 12.546,
+      "sha256": "d36e8b54a8c6869c2f351f6415c9f1ca38f67325f1c01b14591b0b661085893b",
+      "shot": "S01"
+    },
+    "0040": {
+      "bytes": 6668958,
+      "camera": "S01 / Rendezvous",
+      "frame": 40,
+      "idat_sha256": "ff9edb4e30933fa95ed8e593d854753cfaa9ef194504216b463a92be68fd77b1",
+      "path": "S01/MR_0040.png",
+      "seconds": 12.641,
+      "sha256": "8892a95418154dae93d01c9eaf8d4c219e87eba175f3d16d168e98ff438879aa",
+      "shot": "S01"
+    },
+    "0041": {
+      "bytes": 6626595,
+      "camera": "S01 / Rendezvous",
+      "frame": 41,
+      "idat_sha256": "df316413ceed464f6bc4a17ece66d2e9aa6be5a96f4585d2d2cabac40399aec0",
+      "path": "S01/MR_0041.png",
+      "seconds": 12.453,
+      "sha256": "2f6192ca6301bd02ef5652d0dd83248126f1b8003786625a31994955d4df47a8",
+      "shot": "S01"
+    },
+    "0042": {
+      "bytes": 6585002,
+      "camera": "S01 / Rendezvous",
+      "frame": 42,
+      "idat_sha256": "27a5a96d0dd1750546025988ce0d4f69150c97e5a43f669202f7323319a86572",
+      "path": "S01/MR_0042.png",
+      "seconds": 12.359,
+      "sha256": "23f42a835aae2fa3e052bdd1438ada7d64ab55242ac69c07d6672ec6ef011923",
+      "shot": "S01"
+    },
+    "0043": {
+      "bytes": 6552680,
+      "camera": "S01 / Rendezvous",
+      "frame": 43,
+      "idat_sha256": "89b86b2f1af4b5431614d2c7218df5eca12791aede000453a0edf1f4c2703e9e",
+      "path": "S01/MR_0043.png",
+      "seconds": 12.391,
+      "sha256": "2244e6abfc394f24d9cd364b702c8e8297b8a40764b3ce3eaf45e50ff7c1983d",
+      "shot": "S01"
+    },
+    "0044": {
+      "bytes": 6540384,
+      "camera": "S01 / Rendezvous",
+      "frame": 44,
+      "idat_sha256": "d4ef70d8d51f362dbfdb988e7face8cf1968924f74c6734db0591259db8ffcd7",
+      "path": "S01/MR_0044.png",
+      "seconds": 12.625,
+      "sha256": "248cfae45ea76185c3198bb28b6bbdc55d0f173cdc4ca76b58b2b36436098bf9",
+      "shot": "S01"
+    },
+    "0045": {
+      "bytes": 6522002,
+      "camera": "S01 / Rendezvous",
+      "frame": 45,
+      "idat_sha256": "da75a727dec9f2c500ed48c207b992070e6f7c6edeaf786ac9becf079d44ed71",
+      "path": "S01/MR_0045.png",
+      "seconds": 12.485,
+      "sha256": "617f29db815e00aa616343db1ed9d32b8d923860d5d889a6aba6a9f5ee86f366",
+      "shot": "S01"
+    },
+    "0046": {
+      "bytes": 6490044,
+      "camera": "S01 / Rendezvous",
+      "frame": 46,
+      "idat_sha256": "6137ae9ded7ab4c5b30d9a8979275b3627c57c90ee95d139ced26ccfcad8f361",
+      "path": "S01/MR_0046.png",
+      "seconds": 12.375,
+      "sha256": "266699e10c99979417143a67042d49f9fc9d72f5f412ba6aeb6d08f433779d87",
+      "shot": "S01"
+    },
+    "0047": {
+      "bytes": 6468453,
+      "camera": "S01 / Rendezvous",
+      "frame": 47,
+      "idat_sha256": "42f4cee6807f399ec32848cb2bddddcac16a371ecefd24e5f7ba2132d21a4f51",
+      "path": "S01/MR_0047.png",
+      "seconds": 12.328,
+      "sha256": "a73ff4ab5405a56b3affb54ba5e73324b7b99db2332cc5612152136b42bee6b6",
+      "shot": "S01"
+    },
+    "0048": {
+      "bytes": 6442755,
+      "camera": "S01 / Rendezvous",
+      "frame": 48,
+      "idat_sha256": "7b998bb1b648b489f8f56b15b42ea6064989ea11e53d3b113a20c12f16652d46",
+      "path": "S01/MR_0048.png",
+      "seconds": 12.5,
+      "sha256": "cf14ac34c937e12f84254bf763139af12bcfa588fa3f1b01419ea79d9adc86d1",
+      "shot": "S01"
+    },
+    "0049": {
+      "bytes": 6413911,
+      "camera": "S01 / Rendezvous",
+      "frame": 49,
+      "idat_sha256": "339b156b5c61562048580a14afbe914f47f2301bb2a58727ba55decf8eda7725",
+      "path": "S01/MR_0049.png",
+      "seconds": 12.312,
+      "sha256": "21de1ae992a19cba4bdfc8967e39057dc3551a0abbae7a63ffb608794ac7d0c0",
+      "shot": "S01"
+    },
+    "0050": {
+      "bytes": 6370511,
+      "camera": "S01 / Rendezvous",
+      "frame": 50,
+      "idat_sha256": "e2ed179047630f5ca06025a703e43a74ae59e55f3567a0f7b8e66b4465487da8",
+      "path": "S01/MR_0050.png",
+      "seconds": 12.437,
+      "sha256": "458960693f72b60d6d2164c354de2f9063b8bd65606e63c1d8e5b245673842ff",
+      "shot": "S01"
+    },
+    "0051": {
+      "bytes": 6322298,
+      "camera": "S01 / Rendezvous",
+      "frame": 51,
+      "idat_sha256": "1ed7a61a1bfbbe26e56e42caacf3877322f8be1d47970962f1bb780de03fd3c5",
+      "path": "S01/MR_0051.png",
+      "seconds": 12.375,
+      "sha256": "c438db4241d309415ae52e46dcc23ae92a6848c71b3736d383df26c2e5f16ad0",
+      "shot": "S01"
+    },
+    "0052": {
+      "bytes": 6274261,
+      "camera": "S01 / Rendezvous",
+      "frame": 52,
+      "idat_sha256": "ebf641e39cfe2a969b267fc68e92c397a29f8b2a836e84b845f694baf2d49587",
+      "path": "S01/MR_0052.png",
+      "seconds": 12.375,
+      "sha256": "de9701c7fef2992552ec0ead12d5e045ffb763648cf45e7ed5f06528e9da397d",
+      "shot": "S01"
+    },
+    "0053": {
+      "bytes": 6242000,
+      "camera": "S01 / Rendezvous",
+      "frame": 53,
+      "idat_sha256": "56020db6c06ae7b115b3b95544028f8a92378faa83add5a845125f369b821431",
+      "path": "S01/MR_0053.png",
+      "seconds": 12.453,
+      "sha256": "23de04d81666a02338f2d9e39cf9a55fa24821fdc10382137d8d155ddc403910",
+      "shot": "S01"
+    },
+    "0054": {
+      "bytes": 6231321,
+      "camera": "S01 / Rendezvous",
+      "frame": 54,
+      "idat_sha256": "72aa89b383025f006d880f9ac77cae0c8b23c105d2b642ad32028b94957c796c",
+      "path": "S01/MR_0054.png",
+      "seconds": 12.594,
+      "sha256": "64055a3b0593412bfea4bbef7167d781bf4fac780c6a3fc2bc0981776cfbcb13",
+      "shot": "S01"
+    },
+    "0055": {
+      "bytes": 6223299,
+      "camera": "S01 / Rendezvous",
+      "frame": 55,
+      "idat_sha256": "3dcf2046e828be692a21be2fd40576a27a219de840fbdc9043d68358aeaff418",
+      "path": "S01/MR_0055.png",
+      "seconds": 12.563,
+      "sha256": "26d6bf33bc066e29c0f43b156a1f68c2466b84fc86132e7eedde94183b136a03",
+      "shot": "S01"
+    },
+    "0056": {
+      "bytes": 6207174,
+      "camera": "S01 / Rendezvous",
+      "frame": 56,
+      "idat_sha256": "b2a0377f8d45842ea598fd3812444e015c094534118ce73986e616cbd4171dae",
+      "path": "S01/MR_0056.png",
+      "seconds": 12.735,
+      "sha256": "581cad46af9020ba7e6eaa4720ffc8b251f0e49980d331856a3f6ab37f95ba1a",
+      "shot": "S01"
+    },
+    "0057": {
+      "bytes": 6226421,
+      "camera": "S01 / Rendezvous",
+      "frame": 57,
+      "idat_sha256": "6b314a683086cc9ec9cd358f2503d334dab8f27404231f4b78eb86b38fb0b90a",
+      "path": "S01/MR_0057.png",
+      "seconds": 12.61,
+      "sha256": "6d6ede0bed684aef21a7bf31a39d059f73d3727444d01fa8c53cbef9841a819e",
+      "shot": "S01"
+    },
+    "0058": {
+      "bytes": 6237972,
+      "camera": "S01 / Rendezvous",
+      "frame": 58,
+      "idat_sha256": "ca40a6c61ddfc7f950e74dd760b5fb8097b1cad505b6cd6b9758486f044a1695",
+      "path": "S01/MR_0058.png",
+      "seconds": 12.704,
+      "sha256": "c00f7bace2eb2daa053eb3e1d60fb1e109c84324392f1ad7725850c48f802ca5",
+      "shot": "S01"
+    },
+    "0059": {
+      "bytes": 6259948,
+      "camera": "S01 / Rendezvous",
+      "frame": 59,
+      "idat_sha256": "8b37a0a0fe3ce19aa797e5058defb4b08e66c06b3cf180d4f737fd30458ce108",
+      "path": "S01/MR_0059.png",
+      "seconds": 12.719,
+      "sha256": "e6df8ad5199d57f974524c1aaf2117b41b9beefe47dbeedc23b5855d4ee6f8ee",
+      "shot": "S01"
+    },
+    "0060": {
+      "bytes": 6280455,
+      "camera": "S01 / Rendezvous",
+      "frame": 60,
+      "idat_sha256": "16d9dbb7ee87ad3db85fe532867baf841b8f16ca25207188e05d54808be4ddcc",
+      "path": "S01/MR_0060.png",
+      "seconds": 12.89,
+      "sha256": "70de08207065acc6d48e505981051206931edd3bbc20bba3cad726ffc0131e43",
+      "shot": "S01"
+    },
+    "0061": {
+      "bytes": 6296588,
+      "camera": "S01 / Rendezvous",
+      "frame": 61,
+      "idat_sha256": "356478ac4f1c6270c8025e3971d36209820481476d9909c59c56dc70ae1079b0",
+      "path": "S01/MR_0061.png",
+      "seconds": 12.765,
+      "sha256": "c803523429b422877da0f07f4d20b262543be15baa5bd5890803ca8e085b1f50",
+      "shot": "S01"
+    },
+    "0062": {
+      "bytes": 6298701,
+      "camera": "S01 / Rendezvous",
+      "frame": 62,
+      "idat_sha256": "e66c29ba814156466951dd8cb71d4754031e3e1003aba81227a2263d8c35fa52",
+      "path": "S01/MR_0062.png",
+      "seconds": 12.922,
+      "sha256": "1b31297fb584d9c0d9a7dba96dc00a9f4ed7ca43ab6a574da18c6ab6d98e41ac",
+      "shot": "S01"
+    },
+    "0063": {
+      "bytes": 6296245,
+      "camera": "S01 / Rendezvous",
+      "frame": 63,
+      "idat_sha256": "4a38c6de9ad6f0fd1270411e0a73ac5a2be89fdb3d6d3f7478048f0c39b22c13",
+      "path": "S01/MR_0063.png",
+      "seconds": 13.156,
+      "sha256": "b33d9cd73fcec20010af40bf7ae915b9effe97665b4f26f34702d23b963bdde6",
+      "shot": "S01"
+    },
+    "0064": {
+      "bytes": 6274360,
+      "camera": "S01 / Rendezvous",
+      "frame": 64,
+      "idat_sha256": "703e0492694ac8334d08c746e9583e25658bf6cb5944589de205bc3bb0bdafed",
+      "path": "S01/MR_0064.png",
+      "seconds": 13.063,
+      "sha256": "6aa3881df7e15db60cf71913e157f4c4cee84c97851e0ea33677f0fd4ee7547c",
+      "shot": "S01"
+    },
+    "0065": {
+      "bytes": 6247443,
+      "camera": "S01 / Rendezvous",
+      "frame": 65,
+      "idat_sha256": "ad0b5f2c5d06eb7322e0fa904de972998f389a6ecd01860da188e494bd9b0312",
+      "path": "S01/MR_0065.png",
+      "seconds": 13.047,
+      "sha256": "f5f4d3b9058a0cfd64d0c68def6e5a45a7fb3dc3dccddc4676ad64e6fb51725b",
+      "shot": "S01"
+    },
+    "0066": {
+      "bytes": 6223883,
+      "camera": "S01 / Rendezvous",
+      "frame": 66,
+      "idat_sha256": "2794b72832b2813f30c0a29f3f3f7e15f295a5217574d0ff5643c83a3001fb7f",
+      "path": "S01/MR_0066.png",
+      "seconds": 13.218,
+      "sha256": "41244dc79af0d6ff30ef580f8b6bc69a03c17891435d3fe1256be8abd5828362",
+      "shot": "S01"
+    },
+    "0067": {
+      "bytes": 6202720,
+      "camera": "S01 / Rendezvous",
+      "frame": 67,
+      "idat_sha256": "bfd9154b9eb3fd150b76cf29f0fd94e45c083ef109730fd5bc97775beceb022e",
+      "path": "S01/MR_0067.png",
+      "seconds": 13.172,
+      "sha256": "bb0cde59a516a1f7f74f09d595740a1b7fdbbf4b9b5f2d4f24cffbcc69121097",
+      "shot": "S01"
+    },
+    "0068": {
+      "bytes": 6171008,
+      "camera": "S01 / Rendezvous",
+      "frame": 68,
+      "idat_sha256": "ae31d3fa82e507cae9ace892082726f3b45ddcd7ac0adb9a9d7dbb4f5760f7e7",
+      "path": "S01/MR_0068.png",
+      "seconds": 13.296,
+      "sha256": "b41878d3206182b0eeb6d8c9d104be8143fc1d8029cbde74d40a657f52e76339",
+      "shot": "S01"
+    },
+    "0069": {
+      "bytes": 6143692,
+      "camera": "S01 / Rendezvous",
+      "frame": 69,
+      "idat_sha256": "ed1346b222369a78388338cb967e68e9e981c82397f33229d3a92c8984e7ad1a",
+      "path": "S01/MR_0069.png",
+      "seconds": 13.313,
+      "sha256": "648dcde57cad9714d475f5b957e8cf380e36c1fa8ab4211114780d6c75c5b2f8",
+      "shot": "S01"
+    },
+    "0070": {
+      "bytes": 6116059,
+      "camera": "S01 / Rendezvous",
+      "frame": 70,
+      "idat_sha256": "81d888cbf13592144a53191c772c705a87e66bfd51d3cdece6102096a6a806ee",
+      "path": "S01/MR_0070.png",
+      "seconds": 13.453,
+      "sha256": "418c5982b7ac5a536e83b18ef74c9066b486fb0f19704528d9dd334bee68ccbe",
+      "shot": "S01"
+    },
+    "0071": {
+      "bytes": 6089418,
+      "camera": "S01 / Rendezvous",
+      "frame": 71,
+      "idat_sha256": "39bb1065daf25a74800c8b25032a69e172c84c5581a50cbb223fedd68b3ba55c",
+      "path": "S01/MR_0071.png",
+      "seconds": 13.469,
+      "sha256": "528795ec4a8037eff296616c15c4a651f77c3c9ed21ddbdceea6425f1f69d41a",
+      "shot": "S01"
+    },
+    "0072": {
+      "bytes": 6062446,
+      "camera": "S01 / Rendezvous",
+      "frame": 72,
+      "idat_sha256": "7c60813a8a7a7b793bcd2b63ddea5a037ab90092722615919fc47d5855e738cd",
+      "path": "S01/MR_0072.png",
+      "seconds": 13.672,
+      "sha256": "0728e333931f0811e57f0dd96702f45bec6b12eb19190df36edefadff8618211",
+      "shot": "S01"
+    },
+    "0073": {
+      "bytes": 6025855,
+      "camera": "S01 / Rendezvous",
+      "frame": 73,
+      "idat_sha256": "e4d27aa27d460153d03f5045a61558855cf0ec62728862a15a2f1be9eee79209",
+      "path": "S01/MR_0073.png",
+      "seconds": 13.36,
+      "sha256": "e3ebf16b8891a15b8622d25d45466fbfa786bddbe502b99efea32878b990ade3",
+      "shot": "S01"
+    },
+    "0074": {
+      "bytes": 5990646,
+      "camera": "S01 / Rendezvous",
+      "frame": 74,
+      "idat_sha256": "74be685be227078b22c8cbbf89f408e7909ca39443d254c4d6962ad243b7f323",
+      "path": "S01/MR_0074.png",
+      "seconds": 13.907,
+      "sha256": "16cd2d6cbb1e293b3900154a5d1a59908bc78b1555e27bdf4462c09226273ee2",
+      "shot": "S01"
+    },
+    "0075": {
+      "bytes": 5968488,
+      "camera": "S01 / Rendezvous",
+      "frame": 75,
+      "idat_sha256": "d9d886e15a63227a3745f46017aec121019b790fe8b1f7e7bbf9514c89c8e433",
+      "path": "S01/MR_0075.png",
+      "seconds": 13.656,
+      "sha256": "2c979c2c8cf9c8ce52bd9c243992fc289264e4270f90426150ec13ef74a0a6ef",
+      "shot": "S01"
+    },
+    "0076": {
+      "bytes": 5954775,
+      "camera": "S01 / Rendezvous",
+      "frame": 76,
+      "idat_sha256": "57d162e5889a303cdaf3b2d9360f541d932fb4016b13a7e89600cee7fd15a182",
+      "path": "S01/MR_0076.png",
+      "seconds": 13.672,
+      "sha256": "4f8212f994e604ba0b687e333ffb0dbdf954593bfae5d292c149247efaa3af85",
+      "shot": "S01"
+    },
+    "0077": {
+      "bytes": 5940048,
+      "camera": "S01 / Rendezvous",
+      "frame": 77,
+      "idat_sha256": "af320d3f57254f453243aa97de38f0d0aa29c720325b7dc912210aba14b0a757",
+      "path": "S01/MR_0077.png",
+      "seconds": 13.625,
+      "sha256": "2f07e9f03ff3cb2a0aa1e40c34c0c90ae9861cd272554168022ce41046620d1c",
+      "shot": "S01"
+    },
+    "0078": {
+      "bytes": 5925555,
+      "camera": "S01 / Rendezvous",
+      "frame": 78,
+      "idat_sha256": "d4f8efb75fba681cf83d44b53d43adf072a8a5d2005d152819c169982c6b10c8",
+      "path": "S01/MR_0078.png",
+      "seconds": 13.437,
+      "sha256": "9217db3ad2874c1ff4347d54d44d863fc2e9d07b5dfe3c0012b7f0c4ccfd099f",
+      "shot": "S01"
+    },
+    "0079": {
+      "bytes": 5915416,
+      "camera": "S01 / Rendezvous",
+      "frame": 79,
+      "idat_sha256": "47fd55e2e9abbd0ff5002e71e9d84d849cbbe7e0dd14d4d61a9f8630f2228486",
+      "path": "S01/MR_0079.png",
+      "seconds": 13.625,
+      "sha256": "aac38a67c692997b7827b6b3b473ced51d85011a7a4ba4834d41c2fbd6e5c5d9",
+      "shot": "S01"
+    },
+    "0080": {
+      "bytes": 5905475,
+      "camera": "S01 / Rendezvous",
+      "frame": 80,
+      "idat_sha256": "17b8742856ffb0e94f66ce5ac9a2945956da4a63e34297b635cae2f6f3ff6d28",
+      "path": "S01/MR_0080.png",
+      "seconds": 13.656,
+      "sha256": "da7d729d4af8d31873f5d74ba0e861142bfaff1d015f9047eb7c81e7a1fadb0a",
+      "shot": "S01"
+    },
+    "0081": {
+      "bytes": 5897855,
+      "camera": "S01 / Rendezvous",
+      "frame": 81,
+      "idat_sha256": "11001fa02a95fb6ee0a045497dc1d5f34fe2cf3d674a09bebddc92e5794788e0",
+      "path": "S01/MR_0081.png",
+      "seconds": 13.796,
+      "sha256": "cc74455a0596634df636e712b62ef99fed32e55d90958291c005c69ce10beb9b",
+      "shot": "S01"
+    },
+    "0082": {
+      "bytes": 5908759,
+      "camera": "S01 / Rendezvous",
+      "frame": 82,
+      "idat_sha256": "ca8c77f3b5de084eadc8fa6ed43b69d62d335e313c52143d83785a0238bf39dd",
+      "path": "S01/MR_0082.png",
+      "seconds": 14.109,
+      "sha256": "6816677a9433ec09de154a8aac1f642e12a28e20d2f920cc6f53554110c0b3b7",
+      "shot": "S01"
+    },
+    "0083": {
+      "bytes": 5920057,
+      "camera": "S01 / Rendezvous",
+      "frame": 83,
+      "idat_sha256": "e7ead4549d922012669556508934f2d615d2292c72af80472470219e55de5b16",
+      "path": "S01/MR_0083.png",
+      "seconds": 14.203,
+      "sha256": "89426ff749b1876aa00989b437c98a5d80e6c152fe90d219c94de75cca7d1193",
+      "shot": "S01"
+    },
+    "0084": {
+      "bytes": 5923994,
+      "camera": "S01 / Rendezvous",
+      "frame": 84,
+      "idat_sha256": "7ad3f4761c975bd1daf6c142faeb39a77b4e3b84031d02c4aca5ef6a9b1ad836",
+      "path": "S01/MR_0084.png",
+      "seconds": 14.594,
+      "sha256": "4ae5da03984e076f0d43d47cdc328b6b6052e247490263c3aa23933c28878966",
+      "shot": "S01"
+    },
+    "0085": {
+      "bytes": 6445546,
+      "camera": "S02 / The offer",
+      "frame": 85,
+      "idat_sha256": "e912c77b23545a3e3d56cfac0de7edb0dd72784ba92d4da5e9f46bc55852b516",
+      "path": "S02/MR_0085.png",
+      "seconds": 15.172,
+      "sha256": "0a80712beeede3dda35d791a6531f50aec4356ba9a2deab9640a86736abebb01",
+      "shot": "S02"
+    },
+    "0086": {
+      "bytes": 6464144,
+      "camera": "S02 / The offer",
+      "frame": 86,
+      "idat_sha256": "ea268feed24cd4a9aca0f9025c0f29a1a51c88954defdf079f11429b5738d9ac",
+      "path": "S02/MR_0086.png",
+      "seconds": 15.718,
+      "sha256": "e6ac66a787a5ae5904159dcbb7ea13e2bda4720b212968b82c5aea64843c4968",
+      "shot": "S02"
+    },
+    "0087": {
+      "bytes": 6478474,
+      "camera": "S02 / The offer",
+      "frame": 87,
+      "idat_sha256": "2e2c832a2e97129bae466b79b904c5d258e81a1d64d4c435fa458f4ea86a9b01",
+      "path": "S02/MR_0087.png",
+      "seconds": 15.531,
+      "sha256": "7240d8558c1137ea641458aea6bc0f3fd863679782495564874bad43c2fd5538",
+      "shot": "S02"
+    },
+    "0088": {
+      "bytes": 6495625,
+      "camera": "S02 / The offer",
+      "frame": 88,
+      "idat_sha256": "b3fa6cd1eec5fa1af370a3a0028579b597899ba75a5dce8f989a22219f5eec20",
+      "path": "S02/MR_0088.png",
+      "seconds": 15.469,
+      "sha256": "60a6f277ab1b5e62b6b1643a389b020a914561e5a6e841821a149ebafdab04d4",
+      "shot": "S02"
+    },
+    "0089": {
+      "bytes": 6514517,
+      "camera": "S02 / The offer",
+      "frame": 89,
+      "idat_sha256": "d3f581d5aefc1ef5adc7f07822883298edb6d6b650b0f126b523ee5eabd42e22",
+      "path": "S02/MR_0089.png",
+      "seconds": 15.547,
+      "sha256": "3d14df67f5fd85f141f14975e4d52769e504b2278d25b000ab6bf8cfaf39b3a8",
+      "shot": "S02"
+    },
+    "0090": {
+      "bytes": 6531431,
+      "camera": "S02 / The offer",
+      "frame": 90,
+      "idat_sha256": "d18f51179ef5501ee73d00c9204aa42dff4e2025666fc15b2197dc8ccc32bf96",
+      "path": "S02/MR_0090.png",
+      "seconds": 15.609,
+      "sha256": "3ded88dd3d3894010d7e812ee6a20127a83513405ebbc4ddea99f0b78e1cef7f",
+      "shot": "S02"
+    },
+    "0091": {
+      "bytes": 6545000,
+      "camera": "S02 / The offer",
+      "frame": 91,
+      "idat_sha256": "8c7673ed0674a2db660d396762ff88a6db2078b35e75b278f7cfcd99b30e7be9",
+      "path": "S02/MR_0091.png",
+      "seconds": 15.5,
+      "sha256": "d780a3033465d3de5e50b1ecb017bf1eefb68394d1eee2b2dae352ae4fb0f00e",
+      "shot": "S02"
+    },
+    "0092": {
+      "bytes": 6551718,
+      "camera": "S02 / The offer",
+      "frame": 92,
+      "idat_sha256": "aac35d1099d8d354f5d17ad24ac5e4b0cdfd0fdb06fa3ec02d20f98134b59704",
+      "path": "S02/MR_0092.png",
+      "seconds": 15.625,
+      "sha256": "51d2a6b30fd1343bdefbf3e6e159939239095e27cb1c24908dba3f5b6afd3ab2",
+      "shot": "S02"
+    },
+    "0093": {
+      "bytes": 6556351,
+      "camera": "S02 / The offer",
+      "frame": 93,
+      "idat_sha256": "09f8cf1293ee4446ed6aa70e8c89b4e4c1af3c7d97974090673edae8afaf37c6",
+      "path": "S02/MR_0093.png",
+      "seconds": 15.781,
+      "sha256": "f167794e4209aaa20295042c32f47046a6e3fef86c7d094f7eb879fd079719f4",
+      "shot": "S02"
+    },
+    "0094": {
+      "bytes": 6558243,
+      "camera": "S02 / The offer",
+      "frame": 94,
+      "idat_sha256": "67ce315477b497a9e8cd83efe5e3a0cf5858e650c9292f6683950b5cd8500154",
+      "path": "S02/MR_0094.png",
+      "seconds": 15.719,
+      "sha256": "0bb735bfbdd0389c9b4f1af270f27a098a52d0beb30e9fa432aae721588f5681",
+      "shot": "S02"
+    },
+    "0095": {
+      "bytes": 6572411,
+      "camera": "S02 / The offer",
+      "frame": 95,
+      "idat_sha256": "c0924216e3aaaca9ebd92dc78d79c8dfbebdce3840c8b43a973a6dc93c0337ac",
+      "path": "S02/MR_0095.png",
+      "seconds": 15.703,
+      "sha256": "b451fd856ed5b486a7256a01c2ab44d23ee9adbe8dcfb3c517b2bacd25456473",
+      "shot": "S02"
+    },
+    "0096": {
+      "bytes": 6583539,
+      "camera": "S02 / The offer",
+      "frame": 96,
+      "idat_sha256": "030b019ede6674ce423f800b51fc5b219fd31e8281b3520ef974e63ffc842a4d",
+      "path": "S02/MR_0096.png",
+      "seconds": 15.469,
+      "sha256": "9ec4132e9750736d2b53e69fde9198a50994a84e477f2ace6e5c47d64c44e5b3",
+      "shot": "S02"
+    },
+    "0097": {
+      "bytes": 6592015,
+      "camera": "S02 / The offer",
+      "frame": 97,
+      "idat_sha256": "77b5b6575ac39354b4fd53a7df328f479cf0b0b64b341c08c46733fddd79dbe9",
+      "path": "S02/MR_0097.png",
+      "seconds": 16.078,
+      "sha256": "355273f26bc6bcf5a22982b87a198f00e8134e517f759666b6dea83525b313a5",
+      "shot": "S02"
+    },
+    "0098": {
+      "bytes": 6599002,
+      "camera": "S02 / The offer",
+      "frame": 98,
+      "idat_sha256": "47511681c76926f8d0f095c28cb2fb80ec78b4a8739ef2da3499bf9a329f4af9",
+      "path": "S02/MR_0098.png",
+      "seconds": 16.5,
+      "sha256": "473d2ba601c4c52ee5b5b15c4d24a1c95e41754a2622f22a734bfb1a971ca428",
+      "shot": "S02"
+    },
+    "0099": {
+      "bytes": 6615327,
+      "camera": "S02 / The offer",
+      "frame": 99,
+      "idat_sha256": "908f0593cb57c82a4e18d0933e9f85650481f8d6d355a2211f28b752857d884b",
+      "path": "S02/MR_0099.png",
+      "seconds": 16.36,
+      "sha256": "20f27db3a760e2fdc2fd4ae61f2e63bc0df555b1162d7b8eac090071a82c2b81",
+      "shot": "S02"
+    },
+    "0100": {
+      "bytes": 6622401,
+      "camera": "S02 / The offer",
+      "frame": 100,
+      "idat_sha256": "6a68f21d16da457ff3fb74beb50f5e5f7891c4f283874591a5a8a536838a3c15",
+      "path": "S02/MR_0100.png",
+      "seconds": 16.25,
+      "sha256": "e92e5762ce582708ea367876762613abbc3b2dcbade38b785c328727a5e2df50",
+      "shot": "S02"
+    },
+    "0101": {
+      "bytes": 6625728,
+      "camera": "S02 / The offer",
+      "frame": 101,
+      "idat_sha256": "3f74cf45f60cd5b96939097a4edd30418783704af9d7b6ba7d030c436b577964",
+      "path": "S02/MR_0101.png",
+      "seconds": 16.172,
+      "sha256": "8bf98a7a63c29a5bf9d687b80d5266fc46efda73bd0a0c0bc7abb4d5cfd951e3",
+      "shot": "S02"
+    },
+    "0102": {
+      "bytes": 6642850,
+      "camera": "S02 / The offer",
+      "frame": 102,
+      "idat_sha256": "c50486dbc001a02014d1626944a0d8e96530a2074381c09e1f4f18202bc28898",
+      "path": "S02/MR_0102.png",
+      "seconds": 16.266,
+      "sha256": "1bfaf6e3844bdeae4f7be706ab129c7e3cf1a103ceea572925598b2cf8ca4b56",
+      "shot": "S02"
+    },
+    "0103": {
+      "bytes": 6667164,
+      "camera": "S02 / The offer",
+      "frame": 103,
+      "idat_sha256": "97ea118e25da49130b750c21a0d5993d685994a896a937c26b5770a01e28c75b",
+      "path": "S02/MR_0103.png",
+      "seconds": 18.39,
+      "sha256": "fe05b196e34f6f479a2b9bfa8095acfed4889e465f243f6c35da7cda211364fc",
+      "shot": "S02"
+    },
+    "0104": {
+      "bytes": 6681325,
+      "camera": "S02 / The offer",
+      "frame": 104,
+      "idat_sha256": "4bef9fbeca1cbcdd5441f04766b71002319e561a1ce2123799c98ece481a545d",
+      "path": "S02/MR_0104.png",
+      "seconds": 16.703,
+      "sha256": "e0401d6dbf070b9a89a2982e82786fb4bda160c1600cf66b6c8d332a81532837",
+      "shot": "S02"
+    },
+    "0105": {
+      "bytes": 6684467,
+      "camera": "S02 / The offer",
+      "frame": 105,
+      "idat_sha256": "d55a9a133d9263d85c72831ea87a6b2b9c8f54e2afedf66437fca6bb775e36b6",
+      "path": "S02/MR_0105.png",
+      "seconds": 16.359,
+      "sha256": "e67a721445e54ebb60b510d42034006615f90b4f0568458531c95f5993c6a220",
+      "shot": "S02"
+    },
+    "0106": {
+      "bytes": 6683785,
+      "camera": "S02 / The offer",
+      "frame": 106,
+      "idat_sha256": "734b370e308e2c68b5f4728522b5274b4412e5e5839aed4f12728c318a123b1b",
+      "path": "S02/MR_0106.png",
+      "seconds": 16.625,
+      "sha256": "1c3374f38e99c465c3bb828afca9bfdd32574c3c2b844ad47efe0c4d089b2cce",
+      "shot": "S02"
+    },
+    "0107": {
+      "bytes": 6674950,
+      "camera": "S02 / The offer",
+      "frame": 107,
+      "idat_sha256": "dfffa0739d6db0aef6b562d845caa9369b14b3af7b755f23f07c8b0a080b9593",
+      "path": "S02/MR_0107.png",
+      "seconds": 16.453,
+      "sha256": "675a099f5ea31565dbd2cf38db2cc920567211ad39aeb5293f1d6e96bbc41fa4",
+      "shot": "S02"
+    },
+    "0108": {
+      "bytes": 6666048,
+      "camera": "S02 / The offer",
+      "frame": 108,
+      "idat_sha256": "974e6458fa5102e4676b337e4fa9bbb8ea7708a360cc543713520053b4ef8d08",
+      "path": "S02/MR_0108.png",
+      "seconds": 16.5,
+      "sha256": "2a2121d07a2d3ecab041b98f8141849dfce0acf406c6b738d4012b55c67749e6",
+      "shot": "S02"
+    },
+    "0109": {
+      "bytes": 6656329,
+      "camera": "S02 / The offer",
+      "frame": 109,
+      "idat_sha256": "8854c792fba4cf5e6766f9f009fdd5fa8d48b869e1c55567b078dc09cd96e2fa",
+      "path": "S02/MR_0109.png",
+      "seconds": 16.812,
+      "sha256": "4adfbe6817a73b822938881d57d5c337d52955563992d304245cc3698caf93d3",
+      "shot": "S02"
+    },
+    "0110": {
+      "bytes": 6645707,
+      "camera": "S02 / The offer",
+      "frame": 110,
+      "idat_sha256": "92dd116eaaaaa47d8cae5f53a105e5627daa1bbf231bd05eae6bc355c31c2300",
+      "path": "S02/MR_0110.png",
+      "seconds": 16.875,
+      "sha256": "5b563428a1e45b0a00f6321a8b2eea2c0e283fb05a82699047b0aacb2040cb11",
+      "shot": "S02"
+    },
+    "0111": {
+      "bytes": 6639348,
+      "camera": "S02 / The offer",
+      "frame": 111,
+      "idat_sha256": "7779e3005e63f59534c93e2a028f88e14b6a000e99272c796074ffde93e6152b",
+      "path": "S02/MR_0111.png",
+      "seconds": 16.828,
+      "sha256": "ec6035453b3d53e970ee105903d9195538be3471984569071b0c7925ed45aafa",
+      "shot": "S02"
+    },
+    "0112": {
+      "bytes": 6637598,
+      "camera": "S02 / The offer",
+      "frame": 112,
+      "idat_sha256": "dc897f256714af41147a9c7382ad12973e486acb8bd820c6d88e40b370390e5a",
+      "path": "S02/MR_0112.png",
+      "seconds": 17.032,
+      "sha256": "ae4e58e6492fa3134f5a4d947582fee0a64f46236aa9b69a981c6edd8d769797",
+      "shot": "S02"
+    },
+    "0113": {
+      "bytes": 6642112,
+      "camera": "S02 / The offer",
+      "frame": 113,
+      "idat_sha256": "c1af69f7345a75b60e0a15d1a131b07050439b44a117c30b9116cdb2241e5554",
+      "path": "S02/MR_0113.png",
+      "seconds": 18.5,
+      "sha256": "e3486de60062b064f3f4ff218742bcbb4068295d416d0517cf2df9939ed9c128",
+      "shot": "S02"
+    },
+    "0114": {
+      "bytes": 6623959,
+      "camera": "S02 / The offer",
+      "frame": 114,
+      "idat_sha256": "d5a394235af67feeb72a9b552e0399a8e5743c83dd92d77924940198cef24644",
+      "path": "S02/MR_0114.png",
+      "seconds": 17.641,
+      "sha256": "b649aaa8d145724243eff181eaf59dd0df07cfd1566405d038dcc00bd5a48595",
+      "shot": "S02"
+    },
+    "0115": {
+      "bytes": 6604933,
+      "camera": "S02 / The offer",
+      "frame": 115,
+      "idat_sha256": "22713f30d96f536ffbfb16d7f10d868f7f4dd72d03f03caba643c12bb2d5dbd6",
+      "path": "S02/MR_0115.png",
+      "seconds": 17.64,
+      "sha256": "8449cfe243807e3e0e963a56c01c695dcbd1c0d38e7ded74b65293c30a05b46f",
+      "shot": "S02"
+    },
+    "0116": {
+      "bytes": 6587937,
+      "camera": "S02 / The offer",
+      "frame": 116,
+      "idat_sha256": "09e2bb7aaed2f6ba7213676923dbaca7067f84daaf5de1336bc8a51d98c96735",
+      "path": "S02/MR_0116.png",
+      "seconds": 17.703,
+      "sha256": "960a06f29cf9c31e4f7fe6dd3d1c604a852d9c7583368764977ee947c0d70693",
+      "shot": "S02"
+    },
+    "0117": {
+      "bytes": 6582258,
+      "camera": "S02 / The offer",
+      "frame": 117,
+      "idat_sha256": "4f4c3f6f5e238810e395740a70548d39326ae4b5b58c1e2c4af8f8616abc9b13",
+      "path": "S02/MR_0117.png",
+      "seconds": 20.016,
+      "sha256": "8645878a6cdd14b4ff632f26beade97049d287761dcf8dca87cde84f3bd68296",
+      "shot": "S02"
+    },
+    "0118": {
+      "bytes": 6572420,
+      "camera": "S02 / The offer",
+      "frame": 118,
+      "idat_sha256": "687bd2de3dbc0ab309649fcdb49d89240f7588b2a577a2c5886f6dcfae3443ca",
+      "path": "S02/MR_0118.png",
+      "seconds": 19.828,
+      "sha256": "105c8d0a99f8006a58baa7bd2b9c2fdda5896dd65578579d82aa4204645f1bee",
+      "shot": "S02"
+    },
+    "0119": {
+      "bytes": 6570737,
+      "camera": "S02 / The offer",
+      "frame": 119,
+      "idat_sha256": "749a24c1039bfd7f716ae9d4e8b7a08426d90b837efa1cc6f41cac5c76f05fa2",
+      "path": "S02/MR_0119.png",
+      "seconds": 20.125,
+      "sha256": "439f563eb8ccad55633d74ac2e4672dc8856d8b5faf045bfa6bc0d52032f22a7",
+      "shot": "S02"
+    },
+    "0120": {
+      "bytes": 6578269,
+      "camera": "S02 / The offer",
+      "frame": 120,
+      "idat_sha256": "5967c22c5b1d1e9c6984605ea28d26811fbfaf2e6cc03f83e8e292fc10ad6885",
+      "path": "S02/MR_0120.png",
+      "seconds": 19.984,
+      "sha256": "0d86338430eda7ad2292d1657ace8f4441c8be49ab67f098539c41b235fcd890",
+      "shot": "S02"
+    },
+    "0121": {
+      "bytes": 6577143,
+      "camera": "S02 / The offer",
+      "frame": 121,
+      "idat_sha256": "41c2afd1474c112b223d261434bb85c71d8062ee48e153c556d2e117d0ac81d0",
+      "path": "S02/MR_0121.png",
+      "seconds": 20.343,
+      "sha256": "da75a83adf16971535a4f5623bf0e53fefcb9c0c2d3e08acf4901121e09282ce",
+      "shot": "S02"
+    },
+    "0122": {
+      "bytes": 6574908,
+      "camera": "S02 / The offer",
+      "frame": 122,
+      "idat_sha256": "37b8caa28d22c36c1f60896a169574aa980fa43fbfe2e9334a05cd9b06f93809",
+      "path": "S02/MR_0122.png",
+      "seconds": 20.531,
+      "sha256": "4048e3932fdac3692147514c949d00daaed49a6a5e6cb3949879fe8ccf680666",
+      "shot": "S02"
+    },
+    "0123": {
+      "bytes": 6605650,
+      "camera": "S02 / The offer",
+      "frame": 123,
+      "idat_sha256": "5bb5800e65092206b5ed9258d76472d9ad5c26fb6f9722250ba7bc97fac3bd7b",
+      "path": "S02/MR_0123.png",
+      "seconds": 20.156,
+      "sha256": "fdaf1f5baa5ec3a0ea1888ff23ccb38b5a02a0ef92fc51e9b66b5ccb90bcca13",
+      "shot": "S02"
+    },
+    "0124": {
+      "bytes": 6635047,
+      "camera": "S02 / The offer",
+      "frame": 124,
+      "idat_sha256": "c54cb7fee38fec3a8d7459b3ffa6ea8b0703e627fa6ead35160a5470d55ba7d2",
+      "path": "S02/MR_0124.png",
+      "seconds": 21.094,
+      "sha256": "1f5c1d1285fbb88e1f19df94770feeb43700c9fd58aa4d82c53077389b6422b4",
+      "shot": "S02"
+    },
+    "0125": {
+      "bytes": 6632568,
+      "camera": "S02 / The offer",
+      "frame": 125,
+      "idat_sha256": "c39f5bec13d3a951e44091aa46441b7efe19b1f7bd9b5f6908181da5f5a7119d",
+      "path": "S02/MR_0125.png",
+      "seconds": 21.359,
+      "sha256": "925750670e37f419d90931873d727ff4c29dda28369767f48e5952591ef1cd49",
+      "shot": "S02"
+    },
+    "0126": {
+      "bytes": 6634621,
+      "camera": "S02 / The offer",
+      "frame": 126,
+      "idat_sha256": "78712b42d7d2ea6e24b1a8b89e19724aaf1abc4f595c361546a423f9744e78f2",
+      "path": "S02/MR_0126.png",
+      "seconds": 20.422,
+      "sha256": "cf5012e6c9827f3ab4da36f18b1f732b364e42c61ef75687b9ab867d303e9812",
+      "shot": "S02"
+    },
+    "0127": {
+      "bytes": 6626429,
+      "camera": "S02 / The offer",
+      "frame": 127,
+      "idat_sha256": "279dcd335d6aa37dd457ba549eac185085a565b8387c481b69376c2080da4796",
+      "path": "S02/MR_0127.png",
+      "seconds": 21.453,
+      "sha256": "7d9b12ce3ae205d68a5c5db9c0470353b747db3dddb9f010d92e42fa953791b3",
+      "shot": "S02"
+    },
+    "0128": {
+      "bytes": 6642441,
+      "camera": "S02 / The offer",
+      "frame": 128,
+      "idat_sha256": "943be9a6f00eea9921b5a46e59166a6848af6e8e0a97b90812b6942b7147d1a5",
+      "path": "S02/MR_0128.png",
+      "seconds": 20.797,
+      "sha256": "1dbff711b9a980afd7f04fb1acfdfd3ae84ee8665a76b42d4eeb545fbb413e9a",
+      "shot": "S02"
+    },
+    "0129": {
+      "bytes": 6649970,
+      "camera": "S02 / The offer",
+      "frame": 129,
+      "idat_sha256": "357c1e7ec9767d1cecfd24fe50d8eebef27c3e194a1c96e905cc2f4ce8f50a27",
+      "path": "S02/MR_0129.png",
+      "seconds": 20.359,
+      "sha256": "1d7adc8a9573480306b196a397069c909ccac9acd31552d3d80d6453369543b6",
+      "shot": "S02"
+    },
+    "0130": {
+      "bytes": 6646589,
+      "camera": "S02 / The offer",
+      "frame": 130,
+      "idat_sha256": "02f94df386bc9522a6ea72a785fb0a83c1000f2d5784787da0851138b48a09c2",
+      "path": "S02/MR_0130.png",
+      "seconds": 21.172,
+      "sha256": "05bebbecfd67736f0b1f290ae62bd2d8937c7a9f6e36f3b83b2dceffb79571be",
+      "shot": "S02"
+    },
+    "0131": {
+      "bytes": 6642125,
+      "camera": "S02 / The offer",
+      "frame": 131,
+      "idat_sha256": "5e47ee65305bd3a8eb623ba163ce7210851928104653a7284309aeb5076f5f8c",
+      "path": "S02/MR_0131.png",
+      "seconds": 22.0,
+      "sha256": "8a2eae7fe298af766d8e752c5c3965c82d5ff6be977c8867251a299f95d961b8",
+      "shot": "S02"
+    },
+    "0132": {
+      "bytes": 6635089,
+      "camera": "S02 / The offer",
+      "frame": 132,
+      "idat_sha256": "0beb35c7cdec19de400d7f4b09efec54387f98469624840eefafdeb72deda6d9",
+      "path": "S02/MR_0132.png",
+      "seconds": 20.546,
+      "sha256": "54a2c86eb0d1506a54b14086e928f889819344fa4a83710e4221bea0c157ba61",
+      "shot": "S02"
+    },
+    "0133": {
+      "bytes": 6635113,
+      "camera": "S02 / The offer",
+      "frame": 133,
+      "idat_sha256": "f19df56cc75551e6f6893c30114d6873639f4f635524e146ff3ec4537d966dd0",
+      "path": "S02/MR_0133.png",
+      "seconds": 20.422,
+      "sha256": "409a722f50f9cc11cc708bcc76c6b05a7c8a27a943ed37b9523fc991c6a311bb",
+      "shot": "S02"
+    },
+    "0134": {
+      "bytes": 6632733,
+      "camera": "S02 / The offer",
+      "frame": 134,
+      "idat_sha256": "3e095ed4f6a1aeb54e3a0ad83a71d7b8566bc1552922157e83a966878ca6a385",
+      "path": "S02/MR_0134.png",
+      "seconds": 21.344,
+      "sha256": "1a8e9e741281cd1100892f8398a001ca38ea6231f35d074dd1fdd6abaf35097c",
+      "shot": "S02"
+    },
+    "0135": {
+      "bytes": 6632011,
+      "camera": "S02 / The offer",
+      "frame": 135,
+      "idat_sha256": "cf772ed621beae5e080d74c8924dec3df93121ac364999620f13fe1db3713008",
+      "path": "S02/MR_0135.png",
+      "seconds": 21.609,
+      "sha256": "7cd8092bcdcc7ec3e71455078ad5d2211cfe5b4a92acc36e83dbeff3794b95a7",
+      "shot": "S02"
+    },
+    "0136": {
+      "bytes": 6639359,
+      "camera": "S02 / The offer",
+      "frame": 136,
+      "idat_sha256": "e7e431b3fcc2375d3a4e92ea198dbd6394c16178f6a5cfabe2bef1e82cb4b430",
+      "path": "S02/MR_0136.png",
+      "seconds": 20.547,
+      "sha256": "b4375c2cf3fb062363913aff56a9baf058c14a8dead7ece32552e0ee294d5e18",
+      "shot": "S02"
+    },
+    "0137": {
+      "bytes": 6659627,
+      "camera": "S02 / The offer",
+      "frame": 137,
+      "idat_sha256": "867cb1e04dff87fa502a018aa62529f1dc850cedc6386eaef6677b8945998cf6",
+      "path": "S02/MR_0137.png",
+      "seconds": 20.844,
+      "sha256": "72a27f319a7f4f3879886a481760608413e9b317f89178240d0a5caa9a482be6",
+      "shot": "S02"
+    },
+    "0138": {
+      "bytes": 6666707,
+      "camera": "S02 / The offer",
+      "frame": 138,
+      "idat_sha256": "75889b8cc310ecc7b9de57e96371ce42b52c1d14a7325fba8e865ce8daaeec24",
+      "path": "S02/MR_0138.png",
+      "seconds": 20.438,
+      "sha256": "66112ff7ae2228e87988ac0f85ea602d5e273879147c8fe21f08c44aa06b6c6f",
+      "shot": "S02"
+    },
+    "0139": {
+      "bytes": 6674165,
+      "camera": "S02 / The offer",
+      "frame": 139,
+      "idat_sha256": "71fe1de3a983f7ea1ef409016369dc442822b9b1b4337118179eda7df7eeb0b4",
+      "path": "S02/MR_0139.png",
+      "seconds": 20.485,
+      "sha256": "3799fd7c0e91eb210c594a441366eb60d024785eaffcd2c87b604a6f06bc3f01",
+      "shot": "S02"
+    },
+    "0140": {
+      "bytes": 6692318,
+      "camera": "S02 / The offer",
+      "frame": 140,
+      "idat_sha256": "84ffa613bc86acaff425e450c4648615a23fba124f0c7858b2d4269a9ae189c9",
+      "path": "S02/MR_0140.png",
+      "seconds": 20.844,
+      "sha256": "edfab92dbf64ccada7290787e4ac3766e121d57326a40f339bff36bfd2b9df7e",
+      "shot": "S02"
+    },
+    "0141": {
+      "bytes": 6698623,
+      "camera": "S02 / The offer",
+      "frame": 141,
+      "idat_sha256": "0f0db38c8d08264f13306b74a88b974d3ab6246cb6737eafa6961c7a274ce0c0",
+      "path": "S02/MR_0141.png",
+      "seconds": 21.859,
+      "sha256": "91d29b94d9b20942d9084d9f401ba77c1ec3135949544e31dfefaf328e1a5614",
+      "shot": "S02"
+    },
+    "0142": {
+      "bytes": 6702844,
+      "camera": "S02 / The offer",
+      "frame": 142,
+      "idat_sha256": "09b9d324cdbd44f54c407bd0f1667266464e3077a088f868184412ecdfb1ec88",
+      "path": "S02/MR_0142.png",
+      "seconds": 22.469,
+      "sha256": "72fab405db5c888129fc95659c384dc56c6ef7bb9df6632f2ba0bb2d396bab77",
+      "shot": "S02"
+    },
+    "0143": {
+      "bytes": 6707662,
+      "camera": "S02 / The offer",
+      "frame": 143,
+      "idat_sha256": "907951e749aea7f33e79333a10123731f8b424fd2c951529fae9a23bc058b8a0",
+      "path": "S02/MR_0143.png",
+      "seconds": 21.797,
+      "sha256": "1aa7ed391f72d3607bd2c83ac6a4f0254d270fec539082d2fdec154643699d3d",
+      "shot": "S02"
+    },
+    "0144": {
+      "bytes": 6710084,
+      "camera": "S02 / The offer",
+      "frame": 144,
+      "idat_sha256": "72ae30675ce0dcf38d1e517dbf8e9e41bf1147e8a796af881441c698cf35b725",
+      "path": "S02/MR_0144.png",
+      "seconds": 21.406,
+      "sha256": "62ac0b689f82bb4c21f4cf1a5dc48d1e2c45689132758eac6e597ad51b7b2d5a",
+      "shot": "S02"
+    },
+    "0145": {
+      "bytes": 6704716,
+      "camera": "S02 / The offer",
+      "frame": 145,
+      "idat_sha256": "fefeeb419e7c10590a363f3ea9fa1418d0384890fc76227dda35b95fe252306d",
+      "path": "S02/MR_0145.png",
+      "seconds": 21.953,
+      "sha256": "7f4d1731b67da947cec5211e9e4f838e35389c7b8ca3d7c5f2457901306437c0",
+      "shot": "S02"
+    },
+    "0146": {
+      "bytes": 6714871,
+      "camera": "S02 / The offer",
+      "frame": 146,
+      "idat_sha256": "a8b6e105658bf53df130682436dd086049101024a331fb80b5dcb0b1ed25fb81",
+      "path": "S02/MR_0146.png",
+      "seconds": 21.281,
+      "sha256": "7173f64cf22bb752b9055b9ec59c72112ae2a24c9e5de75c9250d954a717f956",
+      "shot": "S02"
+    },
+    "0147": {
+      "bytes": 6731482,
+      "camera": "S02 / The offer",
+      "frame": 147,
+      "idat_sha256": "f245212a14f9be982bab1d514308fb5f16288a9dc88dfc80d9ee24f15a53c1ab",
+      "path": "S02/MR_0147.png",
+      "seconds": 21.688,
+      "sha256": "a8f3b4b5c9bf860874c1e1bc297a1ab8a0a7e1998866dcfd2f50929b3509ed91",
+      "shot": "S02"
+    },
+    "0148": {
+      "bytes": 6738168,
+      "camera": "S02 / The offer",
+      "frame": 148,
+      "idat_sha256": "f738c144db799ea56ee7a3ed8aced18136522125096b0c85a329b6767c5753b2",
+      "path": "S02/MR_0148.png",
+      "seconds": 21.296,
+      "sha256": "62ddbd25e4e41afbc1c6cf29ac2ddec6899e77e341fb201b201b8d86c41a267f",
+      "shot": "S02"
+    },
+    "0149": {
+      "bytes": 6746729,
+      "camera": "S02 / The offer",
+      "frame": 149,
+      "idat_sha256": "ad9a148c3ea1cf7ffe18f67445e122fe78764ca0de3a0a9cfa70497465847904",
+      "path": "S02/MR_0149.png",
+      "seconds": 21.656,
+      "sha256": "4d16c79aa15a7b443defc94fe88c14ff87103e70dff215bb9d2f1d22a060a2fe",
+      "shot": "S02"
+    },
+    "0150": {
+      "bytes": 6766857,
+      "camera": "S02 / The offer",
+      "frame": 150,
+      "idat_sha256": "c7bb23afbda4cda561aa84198a261753bcba6a2484cfc4fd255ae89e8e4b745e",
+      "path": "S02/MR_0150.png",
+      "seconds": 21.531,
+      "sha256": "a1cf0477b72fadb0231479f08e96203560bf36e162447e363cedd22261397f32",
+      "shot": "S02"
+    },
+    "0151": {
+      "bytes": 6781106,
+      "camera": "S02 / The offer",
+      "frame": 151,
+      "idat_sha256": "7f92ed0cc14f4da8f9d204da4fbaf13e5ee94f76326e113f06c7f74500442653",
+      "path": "S02/MR_0151.png",
+      "seconds": 21.375,
+      "sha256": "90d77686ef6243767e2a757d9c4fd81db49a0422d329ebbd8ad057594ede571c",
+      "shot": "S02"
+    },
+    "0152": {
+      "bytes": 6795201,
+      "camera": "S02 / The offer",
+      "frame": 152,
+      "idat_sha256": "44d53a29a318e5d8de9b6180693c346e37f8518ed59a717742001c8ea6a96eed",
+      "path": "S02/MR_0152.png",
+      "seconds": 21.641,
+      "sha256": "249dc2c4fddd04c7c37e3d514ca58a01f5ce0fde360da360085854793942ee5d",
+      "shot": "S02"
+    },
+    "0153": {
+      "bytes": 6816766,
+      "camera": "S02 / The offer",
+      "frame": 153,
+      "idat_sha256": "bdcdc130a9d3721add5034d40fab2a99d0b7c890f0709cea392ff1a92b3453f4",
+      "path": "S02/MR_0153.png",
+      "seconds": 21.469,
+      "sha256": "83da4c49171cb22264c6ba4a96298a12d3f5f1575f193f1247ac165e4d9be701",
+      "shot": "S02"
+    },
+    "0154": {
+      "bytes": 6825657,
+      "camera": "S02 / The offer",
+      "frame": 154,
+      "idat_sha256": "7c631649bffae05df4a2c20ae4cccecc3e74fee9b82536ef1d4f6a8b89e26ef6",
+      "path": "S02/MR_0154.png",
+      "seconds": 22.187,
+      "sha256": "dd05b4c88f893afbba333410706f552e9d30e066aee02f04456e326d515b1b9b",
+      "shot": "S02"
+    },
+    "0155": {
+      "bytes": 6836392,
+      "camera": "S02 / The offer",
+      "frame": 155,
+      "idat_sha256": "7c7d2f35c81016d4a0fc826a6458c6ca011443961bb9f7e9e9df198b3aeb23e9",
+      "path": "S02/MR_0155.png",
+      "seconds": 22.125,
+      "sha256": "b80f228ee0b30a933e574315cc77f077bf5f453a4829035d96d11e98825e678c",
+      "shot": "S02"
+    },
+    "0156": {
+      "bytes": 6839292,
+      "camera": "S02 / The offer",
+      "frame": 156,
+      "idat_sha256": "03875bc8ee9b3aefc4790ba5b83f529e8278a10bd09ec1ecaba8476009b96cd3",
+      "path": "S02/MR_0156.png",
+      "seconds": 22.422,
+      "sha256": "90481a8353dda9ae871aebf5cd51f59826a8503afbfb1a38a70a14d9f60d31f7",
+      "shot": "S02"
+    },
+    "0157": {
+      "bytes": 6835891,
+      "camera": "S02 / The offer",
+      "frame": 157,
+      "idat_sha256": "f9d48c8ee6aeefe4fb6d0cac95475c4a1774e49cff018f6fc4fe3b93b307b3c9",
+      "path": "S02/MR_0157.png",
+      "seconds": 22.187,
+      "sha256": "96338918c57f2c5bd29a9a50fff935d0a99b681ab171d64845cfcaec4b597d76",
+      "shot": "S02"
+    },
+    "0158": {
+      "bytes": 6842039,
+      "camera": "S02 / The offer",
+      "frame": 158,
+      "idat_sha256": "bd13fc431650cba6969161aac8d54fe390a64a73371576b789e47616a5f7ab7c",
+      "path": "S02/MR_0158.png",
+      "seconds": 23.031,
+      "sha256": "d692ab493784926db1e2d2ea1db0fb78b7c510682e74e2bcde5f448b01bad710",
+      "shot": "S02"
+    },
+    "0159": {
+      "bytes": 6842810,
+      "camera": "S02 / The offer",
+      "frame": 159,
+      "idat_sha256": "fd4c96c0c6e614da30491708fb0b41cbe01a4e252241d132978598fd824db913",
+      "path": "S02/MR_0159.png",
+      "seconds": 22.703,
+      "sha256": "1ba45f9b37dd2833752e0d5bc49306cf93977e6748351fc98f6466e89c23c52a",
+      "shot": "S02"
+    },
+    "0160": {
+      "bytes": 6848145,
+      "camera": "S02 / The offer",
+      "frame": 160,
+      "idat_sha256": "6e5db7373085ab1ac61b350070f500b039862a9d7c13f51e8801d302a13888db",
+      "path": "S02/MR_0160.png",
+      "seconds": 22.438,
+      "sha256": "e6c47269c84176443b8feab906706ef3cf6a2caec963585a5c99ff664dfaf3b4",
+      "shot": "S02"
+    },
+    "0161": {
+      "bytes": 6850922,
+      "camera": "S02 / The offer",
+      "frame": 161,
+      "idat_sha256": "f37904705ec8a0429cc02c51797ceb6608de6997b00ad26ad6720fd82cb23b2c",
+      "path": "S02/MR_0161.png",
+      "seconds": 22.078,
+      "sha256": "b976cd81139fd3fb9a014bc112224ca0372b109bd59862ed0619bf1d6e8831a4",
+      "shot": "S02"
+    },
+    "0162": {
+      "bytes": 6847704,
+      "camera": "S02 / The offer",
+      "frame": 162,
+      "idat_sha256": "7017bd7a5f8d52fd18a02b5a2073e1523b35a20d268e767726ba23059f9de504",
+      "path": "S02/MR_0162.png",
+      "seconds": 22.297,
+      "sha256": "ea793fc00aa51d33daf1a4cec9f24fc09efebacde6504aa83732e77f683e0010",
+      "shot": "S02"
+    },
+    "0163": {
+      "bytes": 6839692,
+      "camera": "S02 / The offer",
+      "frame": 163,
+      "idat_sha256": "d424aa14815c973f758b616afd10f4341edd672c9ae62d8ded42e79927d7d809",
+      "path": "S02/MR_0163.png",
+      "seconds": 22.187,
+      "sha256": "e570bfbedd77bd30ed79dc488d22b38ad44c2cd34d17d9457a8d0b8fc551ac0d",
+      "shot": "S02"
+    },
+    "0164": {
+      "bytes": 6845679,
+      "camera": "S02 / The offer",
+      "frame": 164,
+      "idat_sha256": "c632e04ac19fc12c46ae6bdab1be7849d7213872be844b95962efae28696e7d7",
+      "path": "S02/MR_0164.png",
+      "seconds": 22.843,
+      "sha256": "17378ca768cc62d818c7b485c79a97212b8dbb2b697e495e09ac099d9f4aca05",
+      "shot": "S02"
+    },
+    "0165": {
+      "bytes": 6853728,
+      "camera": "S02 / The offer",
+      "frame": 165,
+      "idat_sha256": "fab64a2c1524abbff5e8c4033667af651f08f7dcd64db6d0223d759e49fae84c",
+      "path": "S02/MR_0165.png",
+      "seconds": 22.125,
+      "sha256": "d81b5d42fc684115722f63e8612911f9e995cd28c0b4511637dc96285ab42c37",
+      "shot": "S02"
+    },
+    "0166": {
+      "bytes": 6851880,
+      "camera": "S02 / The offer",
+      "frame": 166,
+      "idat_sha256": "62fae947c309cd2fbbf2bd745dfb7c1bf74951411f815ba7b07efcf4e7ed7bd2",
+      "path": "S02/MR_0166.png",
+      "seconds": 23.578,
+      "sha256": "ffeb51fd7b884f623efd04c39f6dadf452ba972e447b860effb0e523e1d7c55d",
+      "shot": "S02"
+    },
+    "0167": {
+      "bytes": 6850869,
+      "camera": "S02 / The offer",
+      "frame": 167,
+      "idat_sha256": "efd5cbfad6c161c46133f8dfa7c5d1ac624bde4b1116ce68806cab2c79c9c03e",
+      "path": "S02/MR_0167.png",
+      "seconds": 24.968,
+      "sha256": "157be5f0017ca09a66c6a43891e5fd46dd1a74abccd8e4e28b350778f041bce1",
+      "shot": "S02"
+    },
+    "0168": {
+      "bytes": 6844095,
+      "camera": "S02 / The offer",
+      "frame": 168,
+      "idat_sha256": "e6a06789b1a9fdecd044868d024755c8026c353d7bbf7de218cd448a8db3804d",
+      "path": "S02/MR_0168.png",
+      "seconds": 24.781,
+      "sha256": "c7737ef9501dd984fc0fe00d799bc1a01048f452656081131ea10da53087be45",
+      "shot": "S02"
+    },
+    "0169": {
+      "bytes": 6838023,
+      "camera": "S02 / The offer",
+      "frame": 169,
+      "idat_sha256": "eb32e86328bfa5495e7a2f5b60276b87845d385abdff7798a00471f870a01383",
+      "path": "S02/MR_0169.png",
+      "seconds": 24.922,
+      "sha256": "07af7bae735a35ff414bea7997f823a4c1d8b4a66d118f07531083ec639db8f7",
+      "shot": "S02"
+    },
+    "0170": {
+      "bytes": 6830964,
+      "camera": "S02 / The offer",
+      "frame": 170,
+      "idat_sha256": "9d0e40e26f3713a1f1b5b4f6bf3beb8e1980de5e800c7082f69ca2cb0e39d6d8",
+      "path": "S02/MR_0170.png",
+      "seconds": 24.875,
+      "sha256": "bd959c6113c480f64e9405a868a3f11b7038b900c2b77f42e6a5e385f264cf64",
+      "shot": "S02"
+    },
+    "0171": {
+      "bytes": 6823102,
+      "camera": "S02 / The offer",
+      "frame": 171,
+      "idat_sha256": "067f1e550894d1610c52a9aa006ea1548d77700d9ed26e3bf8733729bb95247e",
+      "path": "S02/MR_0171.png",
+      "seconds": 24.141,
+      "sha256": "10d5c87e7736e97e4e9600bb93e8e1bcb944f8fbd1e7d5cf495a995f1cb7264c",
+      "shot": "S02"
+    },
+    "0172": {
+      "bytes": 6818093,
+      "camera": "S02 / The offer",
+      "frame": 172,
+      "idat_sha256": "4184974624d65feae042fb1d49e806c5f4b29cf98ac05aca6e122fe1315af513",
+      "path": "S02/MR_0172.png",
+      "seconds": 24.203,
+      "sha256": "31c9f7bd222ddc8bd873374fb9b966b8e2af5fbf86a4bd220055d5f29bda9c31",
+      "shot": "S02"
+    },
+    "0173": {
+      "bytes": 6815444,
+      "camera": "S02 / The offer",
+      "frame": 173,
+      "idat_sha256": "494a1f5c193ef554a25b9ec0286ab4a980b21f54f565596876be815a8ea2e289",
+      "path": "S02/MR_0173.png",
+      "seconds": 24.188,
+      "sha256": "986dd182c2c0a19c63890ccf0e2125ab41d1537e328ca31a2d0f96677f18b88a",
+      "shot": "S02"
+    },
+    "0174": {
+      "bytes": 6813820,
+      "camera": "S02 / The offer",
+      "frame": 174,
+      "idat_sha256": "dfdc68d81d9cf6bdd8566ebb0f8258cf0f34d8c1b3e5dda434110a5f1fee1c9e",
+      "path": "S02/MR_0174.png",
+      "seconds": 24.344,
+      "sha256": "ef5a3dad09f6f82d85beea278eeaa7dded2f025fde6c419ca30572d30322726b",
+      "shot": "S02"
+    },
+    "0175": {
+      "bytes": 6794047,
+      "camera": "S03 / Crossing",
+      "frame": 175,
+      "idat_sha256": "72c49ef7f633c908dc614d8eb62856ff725aa29f073a106722a5d8b2b40a1523",
+      "path": "S03/MR_0175.png",
+      "seconds": 23.687,
+      "sha256": "118f59ff36755f90dd369cfdc23d0056a73dfe2eb45988037229c34de62c17cb",
+      "shot": "S03"
+    },
+    "0176": {
+      "bytes": 6793317,
+      "camera": "S03 / Crossing",
+      "frame": 176,
+      "idat_sha256": "fa6c37d882f5ecb33675ddb2555c6f8e12a8c8c24bd32721955978794038e626",
+      "path": "S03/MR_0176.png",
+      "seconds": 23.266,
+      "sha256": "f89bce082c4d6583bbecdff915b9a28fb0b05fc55c036f0df24c6811f9f0526d",
+      "shot": "S03"
+    },
+    "0177": {
+      "bytes": 6790005,
+      "camera": "S03 / Crossing",
+      "frame": 177,
+      "idat_sha256": "59a0d11c0c877707b1e4e692959b4d76c4bdfc0e9d4d61e9011fdf32366b2bbc",
+      "path": "S03/MR_0177.png",
+      "seconds": 23.906,
+      "sha256": "a5cfa389824891be496a85cf118c256f285697ffd5698226875df48c0041197b",
+      "shot": "S03"
+    },
+    "0178": {
+      "bytes": 6786335,
+      "camera": "S03 / Crossing",
+      "frame": 178,
+      "idat_sha256": "0bcb99c2db96dac7fdad32652a015b446ccb12b0fb7d458c4a54dac49f371700",
+      "path": "S03/MR_0178.png",
+      "seconds": 23.687,
+      "sha256": "0c9a612d36170292826a9a20e8b0b77c8849b5286ad50d400e299383a3a011f1",
+      "shot": "S03"
+    },
+    "0179": {
+      "bytes": 6787283,
+      "camera": "S03 / Crossing",
+      "frame": 179,
+      "idat_sha256": "1e018a34bb07c98659be2e1810576ef891c0d38765d887335f6216a949b6d054",
+      "path": "S03/MR_0179.png",
+      "seconds": 23.796,
+      "sha256": "d98673f5d2ca14e0fa4545b5e704ac17cdf21b326ddff0b9e2a32a47b4cc0019",
+      "shot": "S03"
+    },
+    "0180": {
+      "bytes": 6780876,
+      "camera": "S03 / Crossing",
+      "frame": 180,
+      "idat_sha256": "e6c8102234eca9c8e84c116e881b297ee294e849c1f2d5ba542759cbd9c427ab",
+      "path": "S03/MR_0180.png",
+      "seconds": 23.969,
+      "sha256": "6cbbbc2f49df59a04f585a1a3b9a968fc5eb55002f88762d2698897ce6f73467",
+      "shot": "S03"
+    },
+    "0181": {
+      "bytes": 6782096,
+      "camera": "S03 / Crossing",
+      "frame": 181,
+      "idat_sha256": "82c84e232072ab5343ad525d6a008ba650435231b2a9b1a55902add045293ad8",
+      "path": "S03/MR_0181.png",
+      "seconds": 23.938,
+      "sha256": "322a9f18886d5fc47b7879e7fbf50a3852f59a8dc35aabcefaec009519c9280b",
+      "shot": "S03"
+    },
+    "0182": {
+      "bytes": 6782495,
+      "camera": "S03 / Crossing",
+      "frame": 182,
+      "idat_sha256": "c3bd1a42a31dc167935582a2952e2c70a126dc40310e00ffe9ea265a2d994407",
+      "path": "S03/MR_0182.png",
+      "seconds": 24.828,
+      "sha256": "52c0fd42301edf83f1f4d743ec77ab5b3c8249ae1fe6b727ddc07f4c6fe3ac50",
+      "shot": "S03"
+    },
+    "0183": {
+      "bytes": 6777503,
+      "camera": "S03 / Crossing",
+      "frame": 183,
+      "idat_sha256": "874854a4681a2eafab620517c9b73320ec17d1f75e51cd37edc9ea99a92ee96e",
+      "path": "S03/MR_0183.png",
+      "seconds": 24.438,
+      "sha256": "d7e39e6edaf4d5fbbcc01550d27f93a41683960612105ebbed67a31d68d52586",
+      "shot": "S03"
+    },
+    "0184": {
+      "bytes": 6776439,
+      "camera": "S03 / Crossing",
+      "frame": 184,
+      "idat_sha256": "972bf1d1b57b5398c4ee1d4af2db3016ad3efb701ae3166653603a33dcb03427",
+      "path": "S03/MR_0184.png",
+      "seconds": 24.343,
+      "sha256": "77b155d5804c84cf695fa883a8e7698112a0284779cadb91c3ce877079f273f3",
+      "shot": "S03"
+    },
+    "0185": {
+      "bytes": 6779529,
+      "camera": "S03 / Crossing",
+      "frame": 185,
+      "idat_sha256": "fcd8747d809a7531b983eb4ee53a3eaacfa21548d1066fe2600b0e9a88c1ae5f",
+      "path": "S03/MR_0185.png",
+      "seconds": 24.219,
+      "sha256": "e64c3c4b2589de88b114bb2c7099a1b3ee551c2047a54d49a33bc49b6cc69a73",
+      "shot": "S03"
+    },
+    "0186": {
+      "bytes": 6778612,
+      "camera": "S03 / Crossing",
+      "frame": 186,
+      "idat_sha256": "10cccda355c613344fe911b7a6e2198eaebf351ec20b668dac1811012647de5a",
+      "path": "S03/MR_0186.png",
+      "seconds": 23.813,
+      "sha256": "25bc1b6bdc522168018dc13dbf1036554c2de304f8d9d97f98e1d21f65bd28f9",
+      "shot": "S03"
+    },
+    "0187": {
+      "bytes": 6776837,
+      "camera": "S03 / Crossing",
+      "frame": 187,
+      "idat_sha256": "f3fac2f6836450ceec1fee6738440eb437b2f955883980a97f8eaed77d77fb6b",
+      "path": "S03/MR_0187.png",
+      "seconds": 24.562,
+      "sha256": "0dbeb30fe8fcafcd45ff947447748322cf28652fb80f67d0a172530e6ddc4a1e",
+      "shot": "S03"
+    },
+    "0188": {
+      "bytes": 6778188,
+      "camera": "S03 / Crossing",
+      "frame": 188,
+      "idat_sha256": "cf9468de5c3ddff6f010fd75680f2ced1d9be18bce94a92d6e85b69b19fc103d",
+      "path": "S03/MR_0188.png",
+      "seconds": 24.765,
+      "sha256": "cc111c053b647e0eb7d1754ab34489b219cc96003ce33bf72ab072c47b76727f",
+      "shot": "S03"
+    },
+    "0189": {
+      "bytes": 6780786,
+      "camera": "S03 / Crossing",
+      "frame": 189,
+      "idat_sha256": "01a88abfb11cf52d31e99280ee6ad06b1ff8f3e693ac483f4819a91f32b2acda",
+      "path": "S03/MR_0189.png",
+      "seconds": 24.469,
+      "sha256": "fea5b53bc7dc80360cef8856fe69479f2e71b8ae1aa5f71a2a54b1fb692a9e08",
+      "shot": "S03"
+    },
+    "0190": {
+      "bytes": 6785294,
+      "camera": "S03 / Crossing",
+      "frame": 190,
+      "idat_sha256": "a1f254a6c965294917f5ee2dba45716615390ea12ef98ab283c89eb8c02c03d4",
+      "path": "S03/MR_0190.png",
+      "seconds": 24.61,
+      "sha256": "548f77fa25f727b69a3e3bf031f1bfc7ad5d191a2cd2508733d58f76d3d27931",
+      "shot": "S03"
+    },
+    "0191": {
+      "bytes": 6784537,
+      "camera": "S03 / Crossing",
+      "frame": 191,
+      "idat_sha256": "37fd819af9525c862de57b7f1f8ee65713bc726f54e3ca27708731cb7acc7b25",
+      "path": "S03/MR_0191.png",
+      "seconds": 24.766,
+      "sha256": "1d8e161729acb54ca88ea9010d773af509c1a137c554000b5952f44954fe1e83",
+      "shot": "S03"
+    },
+    "0192": {
+      "bytes": 6783246,
+      "camera": "S03 / Crossing",
+      "frame": 192,
+      "idat_sha256": "a638f76e8b529239edb22962f5a93dcc39c57ef598c0b175a936127e0ed091d3",
+      "path": "S03/MR_0192.png",
+      "seconds": 24.171,
+      "sha256": "9bca770992f4194d642608a3dded53a586dde188b4daae5c90d379deffd42329",
+      "shot": "S03"
+    },
+    "0193": {
+      "bytes": 6782751,
+      "camera": "S03 / Crossing",
+      "frame": 193,
+      "idat_sha256": "5a9a1041488ecf4a207f8ac181d5cf37f2e2ef29c4a4ca51d4a116e9bbb0d974",
+      "path": "S03/MR_0193.png",
+      "seconds": 24.672,
+      "sha256": "d51859fc203dd88f137a069e71e519ac68226020580436a255b319638ef48d19",
+      "shot": "S03"
+    },
+    "0194": {
+      "bytes": 6785406,
+      "camera": "S03 / Crossing",
+      "frame": 194,
+      "idat_sha256": "a58d0339fabc031d99fa576e6e929790abca87c267b8ae768cdacaa1ceed9b77",
+      "path": "S03/MR_0194.png",
+      "seconds": 24.766,
+      "sha256": "9dfd04adde51186ea4427c61d8eecb4da2ef766d529757356a419e6227e64e53",
+      "shot": "S03"
+    },
+    "0195": {
+      "bytes": 6783307,
+      "camera": "S03 / Crossing",
+      "frame": 195,
+      "idat_sha256": "39b98dff7fd1b6458941cfe6db8c7559f0137ccbdd4847c0da3bed09171d4930",
+      "path": "S03/MR_0195.png",
+      "seconds": 23.75,
+      "sha256": "30c4483ca357070f7c262092caf1e4af893d8db6247d39f0f010afdacbd73651",
+      "shot": "S03"
+    },
+    "0196": {
+      "bytes": 6780767,
+      "camera": "S03 / Crossing",
+      "frame": 196,
+      "idat_sha256": "22f98e793d9690d1a33eab2daf32d99534e880f203323eefbb14a27298f1f1e1",
+      "path": "S03/MR_0196.png",
+      "seconds": 23.828,
+      "sha256": "931917b743027f374c10536894c3ec9acea06796785d7d32498619667c1a3352",
+      "shot": "S03"
+    },
+    "0197": {
+      "bytes": 6774363,
+      "camera": "S03 / Crossing",
+      "frame": 197,
+      "idat_sha256": "f08dd58f90bf11205cf6a85581edaadade7b79c84e3d125f1455969e6c4c4f73",
+      "path": "S03/MR_0197.png",
+      "seconds": 23.657,
+      "sha256": "4425fa49e046514904dc347abc089c5bc8d1845528ff9345c853fb299ef921d6",
+      "shot": "S03"
+    },
+    "0198": {
+      "bytes": 6766986,
+      "camera": "S03 / Crossing",
+      "frame": 198,
+      "idat_sha256": "4719d92cc5ddd5404d01ca97aea52d8ae28a813e81b3ce58ecb5c51d4afc42e0",
+      "path": "S03/MR_0198.png",
+      "seconds": 23.203,
+      "sha256": "c26b2cb5e80cc4332ef82c88893bb23733fa8a25ad45df1ace0cc1060d4ac019",
+      "shot": "S03"
+    },
+    "0199": {
+      "bytes": 6751999,
+      "camera": "S03 / Crossing",
+      "frame": 199,
+      "idat_sha256": "0563f3717e58bc41fcf94717e3bd79ad92c8250095b825426804bb862f83aca3",
+      "path": "S03/MR_0199.png",
+      "seconds": 22.781,
+      "sha256": "672cc9918af481484fcabd8bba995eb5a360b286fb2eca8d8ae54484e9e197a6",
+      "shot": "S03"
+    },
+    "0200": {
+      "bytes": 6745442,
+      "camera": "S03 / Crossing",
+      "frame": 200,
+      "idat_sha256": "478ee0ae9c8b26a7badf0b0d6d7e52cea04c5f2a8cac9eca1c652b344c006032",
+      "path": "S03/MR_0200.png",
+      "seconds": 22.672,
+      "sha256": "7ffe93745f83633b6333e4202f4b7aed9ea9ec4d91ec7d3b4217a490e4d54685",
+      "shot": "S03"
+    },
+    "0201": {
+      "bytes": 6728792,
+      "camera": "S03 / Crossing",
+      "frame": 201,
+      "idat_sha256": "76988cc7f76a8764fb7a97190decc65df8857b3436d50b552f841c002f8a2bf4",
+      "path": "S03/MR_0201.png",
+      "seconds": 22.375,
+      "sha256": "42382c9124f63398a4ca23a0947b33e8f301ca97a4610bbdb61b4957f0fbf4f3",
+      "shot": "S03"
+    },
+    "0202": {
+      "bytes": 6713943,
+      "camera": "S03 / Crossing",
+      "frame": 202,
+      "idat_sha256": "17a474dedc719b73386fae1c3593715750765c31b02701a1705bcdf4a543fc5a",
+      "path": "S03/MR_0202.png",
+      "seconds": 22.0,
+      "sha256": "b2a9e6541f8705c541b329523e503c74efdf5b9f5a537dffabe50497d9490c02",
+      "shot": "S03"
+    },
+    "0203": {
+      "bytes": 6692881,
+      "camera": "S03 / Crossing",
+      "frame": 203,
+      "idat_sha256": "707da5b1db96571939348bef267a69f44aeba2fad78489144443eb6b3d180223",
+      "path": "S03/MR_0203.png",
+      "seconds": 22.921,
+      "sha256": "aece87b13fbcaf87ef29e86186b0abca6af99692d82b527164eb96433633f744",
+      "shot": "S03"
+    },
+    "0204": {
+      "bytes": 6658708,
+      "camera": "S03 / Crossing",
+      "frame": 204,
+      "idat_sha256": "ebf3985ff44fddbcace1eff997eef2885c96a2bb0c61cf9e43b62bb72127eab8",
+      "path": "S03/MR_0204.png",
+      "seconds": 21.781,
+      "sha256": "90964840be5c646fc291fe1b3bd833ac497d133e39aab0cd8d477b62c09e80b5",
+      "shot": "S03"
+    },
+    "0205": {
+      "bytes": 6627913,
+      "camera": "S03 / Crossing",
+      "frame": 205,
+      "idat_sha256": "555566eb987bae2dee5fd74ada0807024bff8cd7fe547581243ace26cad951ef",
+      "path": "S03/MR_0205.png",
+      "seconds": 21.875,
+      "sha256": "09edf67fe6f849d7e479e58062e240cb8f88f1f2143e03ab8e2e0ea4fadfd37d",
+      "shot": "S03"
+    },
+    "0206": {
+      "bytes": 6600545,
+      "camera": "S03 / Crossing",
+      "frame": 206,
+      "idat_sha256": "303d5cc1023becc59a9347e13050b54f0471a54e72d7333f992fd2eb8083fb2a",
+      "path": "S03/MR_0206.png",
+      "seconds": 21.515,
+      "sha256": "b3be884be95930be8a169d816cafa493e4622ff605dea17c856e5abe140c76d4",
+      "shot": "S03"
+    },
+    "0207": {
+      "bytes": 6568690,
+      "camera": "S03 / Crossing",
+      "frame": 207,
+      "idat_sha256": "281e081919ff9d5b2899f413b54b82b0f0e444e9ce9c5760762881e355d41ca8",
+      "path": "S03/MR_0207.png",
+      "seconds": 21.547,
+      "sha256": "9bd37d7aaa22d11b5a2c432c81c7fd1392d31ae1b332718edde6224a8886816b",
+      "shot": "S03"
+    },
+    "0208": {
+      "bytes": 6550240,
+      "camera": "S03 / Crossing",
+      "frame": 208,
+      "idat_sha256": "cab7a486a824ede7382efe7a3ac1b7af29e38e4cc267b3e36482b755c3b9a1a0",
+      "path": "S03/MR_0208.png",
+      "seconds": 21.5,
+      "sha256": "3749bbc51d64697b0c2ed8ad5d3a1f429178b5f2ce07b88ba1f67c6a5e57f29b",
+      "shot": "S03"
+    },
+    "0209": {
+      "bytes": 6533606,
+      "camera": "S03 / Crossing",
+      "frame": 209,
+      "idat_sha256": "5799837a92a8ad6abb273d939029217e051b9f2a42481ee485dcd67d6b008892",
+      "path": "S03/MR_0209.png",
+      "seconds": 23.469,
+      "sha256": "afdc4ecaf2117b6e3b038b2d84505b7b3c3b279f8cd5b67de2f236795f9826b2",
+      "shot": "S03"
+    },
+    "0210": {
+      "bytes": 6515959,
+      "camera": "S03 / Crossing",
+      "frame": 210,
+      "idat_sha256": "40796366422c72605b44cc1d52c57f91f2f2a6df93e93ec1e91fd1f89e3a5939",
+      "path": "S03/MR_0210.png",
+      "seconds": 21.64,
+      "sha256": "b39c00327f851b27bbc623021609188dd68d06084f326ae9976501a856ad6244",
+      "shot": "S03"
+    },
+    "0211": {
+      "bytes": 6511047,
+      "camera": "S03 / Crossing",
+      "frame": 211,
+      "idat_sha256": "53fbd1447f48e1686eb34cde431ff783b4f07ac55347099a7e81c11a508b1c64",
+      "path": "S03/MR_0211.png",
+      "seconds": 20.844,
+      "sha256": "943bd5c5f367d4af95eba8b80124cd7571aadbfd6c476bae33a58e085e4031cf",
+      "shot": "S03"
+    },
+    "0212": {
+      "bytes": 6511648,
+      "camera": "S03 / Crossing",
+      "frame": 212,
+      "idat_sha256": "10ee0b17e7a9754866387a05c87653cf283252188704c84de46df847f9b56fee",
+      "path": "S03/MR_0212.png",
+      "seconds": 21.11,
+      "sha256": "eebb5167d5a3f49d85ef087f6ef285808991ff91f70b43590cabf8b4505bcf27",
+      "shot": "S03"
+    },
+    "0213": {
+      "bytes": 6504582,
+      "camera": "S03 / Crossing",
+      "frame": 213,
+      "idat_sha256": "dcf53936b63a5c39677a0c8c039528c6b4b3c414f65f795590a6b1790e14078c",
+      "path": "S03/MR_0213.png",
+      "seconds": 20.985,
+      "sha256": "efcbc08ac71f30c7362dffaaba120734386177d3c4a2ca3291b565ff762f68b5",
+      "shot": "S03"
+    },
+    "0214": {
+      "bytes": 6498715,
+      "camera": "S03 / Crossing",
+      "frame": 214,
+      "idat_sha256": "d92d276d4a238893695ac46b35c5d78fd5086b771a35570d109c2af016948a80",
+      "path": "S03/MR_0214.png",
+      "seconds": 22.579,
+      "sha256": "f352235f6821ef390e4b4d30a4e08a869b0118554785e7cfdaf18a1f19a22809",
+      "shot": "S03"
+    },
+    "0215": {
+      "bytes": 6500623,
+      "camera": "S03 / Crossing",
+      "frame": 215,
+      "idat_sha256": "70a1560d6a6153c866ac18ae0d4a106e275f47d03e7cd45d6a94b911a4184b7e",
+      "path": "S03/MR_0215.png",
+      "seconds": 22.765,
+      "sha256": "2ef88e2791ea540524fcef87e6f5b8f7251c723869e589963669ea11197c632d",
+      "shot": "S03"
+    },
+    "0216": {
+      "bytes": 6509969,
+      "camera": "S03 / Crossing",
+      "frame": 216,
+      "idat_sha256": "5adade6826e3fb76d99d494c70b4c08b8d973d9c49ded89628ec3edfae25c4c3",
+      "path": "S03/MR_0216.png",
+      "seconds": 22.531,
+      "sha256": "c5b50bebf117f7dae41f40bc6a0c4a98da9474647823d894fa7f71c6e7a404ff",
+      "shot": "S03"
+    },
+    "0217": {
+      "bytes": 6524284,
+      "camera": "S03 / Crossing",
+      "frame": 217,
+      "idat_sha256": "a04ef892d27d14c7834600872153b53b126b00f17300e1892de9ee1e226d355b",
+      "path": "S03/MR_0217.png",
+      "seconds": 21.187,
+      "sha256": "62d70c129d495fd4a64e1502766b2c76d2542b4f68b1d7ccec1b106c9c6204f8",
+      "shot": "S03"
+    },
+    "0218": {
+      "bytes": 6547550,
+      "camera": "S03 / Crossing",
+      "frame": 218,
+      "idat_sha256": "82bb0ca581f3a741381d662da15129909067be87a109c981d373b141973a9c79",
+      "path": "S03/MR_0218.png",
+      "seconds": 21.969,
+      "sha256": "83e13d77a3cbad72dcbeb584917099e06be290815074d5d015ce128875f1da5a",
+      "shot": "S03"
+    },
+    "0219": {
+      "bytes": 6594665,
+      "camera": "S03 / Crossing",
+      "frame": 219,
+      "idat_sha256": "feb71509cbc09570843fc14f40e59aa43dc4c272ea4c90838909d24e002f9dea",
+      "path": "S03/MR_0219.png",
+      "seconds": 22.438,
+      "sha256": "6d0b15ec62175892264bd7e83809bcd81e082e9ac9c86b547851688d3ba29b1b",
+      "shot": "S03"
+    },
+    "0220": {
+      "bytes": 6638158,
+      "camera": "S03 / Crossing",
+      "frame": 220,
+      "idat_sha256": "323981b54ab6758f2749ca7c09e0a7eec6d31384758d90469101e06261d17bb1",
+      "path": "S03/MR_0220.png",
+      "seconds": 21.516,
+      "sha256": "264da9539636bb87fb2745f8d1476ad79e343e79f3766d801e987d70c6e5165b",
+      "shot": "S03"
+    },
+    "0221": {
+      "bytes": 6677136,
+      "camera": "S03 / Crossing",
+      "frame": 221,
+      "idat_sha256": "76c5afde76fb71fecbba86fcafc139596365e80ca9dcac7068b63fc35415b1a9",
+      "path": "S03/MR_0221.png",
+      "seconds": 23.359,
+      "sha256": "5a05d34d696e43b90fb927b9156926832af0b304a2f56bb44aa3dd758b3c7bff",
+      "shot": "S03"
+    },
+    "0222": {
+      "bytes": 6714887,
+      "camera": "S03 / Crossing",
+      "frame": 222,
+      "idat_sha256": "d8979872583f92ae38c767c9b4fc56e8ceb479ae877c1a9d9b97ca5d50919b46",
+      "path": "S03/MR_0222.png",
+      "seconds": 23.344,
+      "sha256": "15fd10ae57a6939f818f1d8ce392f955e5255ff80c4274c14415f32b7ee68ed6",
+      "shot": "S03"
+    },
+    "0223": {
+      "bytes": 6749791,
+      "camera": "S03 / Crossing",
+      "frame": 223,
+      "idat_sha256": "6f64208e69ac5ea00bc676ea5df7c06996703e3a898f2eac113952cd1f71af7f",
+      "path": "S03/MR_0223.png",
+      "seconds": 22.547,
+      "sha256": "ef58dfae2a4aeee4af6f924122054a1a9a2ea5b0b84b2919218d27870a4e5f1f",
+      "shot": "S03"
+    },
+    "0224": {
+      "bytes": 6761050,
+      "camera": "S03 / Crossing",
+      "frame": 224,
+      "idat_sha256": "86dc116e3eb4e6740981e9f97bc2063a6194fa1f6572586f828392f882ccb084",
+      "path": "S03/MR_0224.png",
+      "seconds": 22.609,
+      "sha256": "77919e59e4b3c81393d6df3e7b369b0164ead4b853f03c9f011aa6480a4f3696",
+      "shot": "S03"
+    },
+    "0225": {
+      "bytes": 6768778,
+      "camera": "S03 / Crossing",
+      "frame": 225,
+      "idat_sha256": "8351c04999ea6c8ffca2677cfe7c465f820f7b08de88fa82e613bd72a2f15370",
+      "path": "S03/MR_0225.png",
+      "seconds": 22.484,
+      "sha256": "42dde2e0016a16df0a50600eb1a6b29c5915f92911f7a5790c96141c62272116",
+      "shot": "S03"
+    },
+    "0226": {
+      "bytes": 6772444,
+      "camera": "S03 / Crossing",
+      "frame": 226,
+      "idat_sha256": "4bb62f724aefc64df061286fc431d4c4dbfb894482ce1cfbacd9a602662eb0f4",
+      "path": "S03/MR_0226.png",
+      "seconds": 22.938,
+      "sha256": "30922bdff75595ed95ac0abe8bba8907ee63186000f824ca271ef8bdb2a3c412",
+      "shot": "S03"
+    },
+    "0227": {
+      "bytes": 6782234,
+      "camera": "S03 / Crossing",
+      "frame": 227,
+      "idat_sha256": "4784d50e3a4797f4b64cafce49cdb9ca3c2f2f40cc4857e5036babae7116075c",
+      "path": "S03/MR_0227.png",
+      "seconds": 22.625,
+      "sha256": "21127406a8a9bcc4af9df223a7e2b47f70f1db3439db8f25bd7a521c865f50c9",
+      "shot": "S03"
+    },
+    "0228": {
+      "bytes": 6788112,
+      "camera": "S03 / Crossing",
+      "frame": 228,
+      "idat_sha256": "72fb3132a3e5b244bb34642ab94c9edab0a6a83ee076df9d1115cfd277f26931",
+      "path": "S03/MR_0228.png",
+      "seconds": 23.172,
+      "sha256": "33fdc84caf4b052f556265c61dc1d22672a39f059e3297199b10121abfa5fa79",
+      "shot": "S03"
+    },
+    "0229": {
+      "bytes": 6796520,
+      "camera": "S03 / Crossing",
+      "frame": 229,
+      "idat_sha256": "3bdd29e08bc81cb6e854703d146c9ba20994c43520edd29d70e928c38fd9a7b0",
+      "path": "S03/MR_0229.png",
+      "seconds": 23.312,
+      "sha256": "a0cf7eb2864f2f76194ff778b9cc769ff36b5da32c84240f91005fe27dad6d07",
+      "shot": "S03"
+    },
+    "0230": {
+      "bytes": 6804155,
+      "camera": "S03 / Crossing",
+      "frame": 230,
+      "idat_sha256": "58f4ae88dcae3fe4ee8b2d64dca1a5edb6ebc4222d74ee72ab7adadcb2768ec3",
+      "path": "S03/MR_0230.png",
+      "seconds": 23.672,
+      "sha256": "1d6dd7136352b33e4d2b488344b5fb6ac2a5b5f565916759108a7b54bcdc96b4",
+      "shot": "S03"
+    },
+    "0231": {
+      "bytes": 6814005,
+      "camera": "S03 / Crossing",
+      "frame": 231,
+      "idat_sha256": "211937123b8989552eacb3a5e939b94a6c13c90dcdf9f8170ea687e31b2d16d8",
+      "path": "S03/MR_0231.png",
+      "seconds": 23.391,
+      "sha256": "5b0a4214a34fdbae8b2f7b01027223d93a97d4f57f5d02117ef80aecd573d0f4",
+      "shot": "S03"
+    },
+    "0232": {
+      "bytes": 6829060,
+      "camera": "S03 / Crossing",
+      "frame": 232,
+      "idat_sha256": "80595c618aeb7bec50787a070964fb91aeff2b7a5efdace11f8d8a63a545ffc0",
+      "path": "S03/MR_0232.png",
+      "seconds": 23.937,
+      "sha256": "669dcb1f6a1c9888ac62ea93d3b710df9d2a0afd3122e611912fa6672ceb281d",
+      "shot": "S03"
+    },
+    "0233": {
+      "bytes": 6837912,
+      "camera": "S03 / Crossing",
+      "frame": 233,
+      "idat_sha256": "6aabbff40fe53bbc5fdc98ec43010de8f253e9d8c54b36f8a4041b5ac5849ecb",
+      "path": "S03/MR_0233.png",
+      "seconds": 23.172,
+      "sha256": "630edfb036cca0e4e9b81abfcac89e6c6f47b31fb8a4d30696462f004e4d7691",
+      "shot": "S03"
+    },
+    "0234": {
+      "bytes": 6845063,
+      "camera": "S03 / Crossing",
+      "frame": 234,
+      "idat_sha256": "9c7ba0ac9d01934e225061b424128286b28d85546f866793e8ff73f43a49e8bf",
+      "path": "S03/MR_0234.png",
+      "seconds": 23.75,
+      "sha256": "8677185907c344bd8c57bfc35655df0d1fcc1588a84bffd7e3e7f955cfef3e49",
+      "shot": "S03"
+    },
+    "0235": {
+      "bytes": 6850305,
+      "camera": "S03 / Crossing",
+      "frame": 235,
+      "idat_sha256": "a16ced56c62da51938311603a6f41cf056efccac6d6da838cdccf9295848065a",
+      "path": "S03/MR_0235.png",
+      "seconds": 23.766,
+      "sha256": "6ef89e27187c8eb726255d9f4f1b5faa38f3bb361249770dcea4b5abff0b41c2",
+      "shot": "S03"
+    },
+    "0236": {
+      "bytes": 6849750,
+      "camera": "S03 / Crossing",
+      "frame": 236,
+      "idat_sha256": "809a18093d30e239c4ce4eff492c58592bfb558114e112901719d06f0dcf9dd9",
+      "path": "S03/MR_0236.png",
+      "seconds": 23.937,
+      "sha256": "a250181f264774f8b40e600b14d931c4d810744e977e9773c2077f723555bc88",
+      "shot": "S03"
+    },
+    "0237": {
+      "bytes": 6850960,
+      "camera": "S03 / Crossing",
+      "frame": 237,
+      "idat_sha256": "3828bf09b74b61a956aeabf717cf935dbef01f4f1b741a7eea05324a3f6de3bd",
+      "path": "S03/MR_0237.png",
+      "seconds": 23.703,
+      "sha256": "adc8388d49159035e9c5216c6a4dd510987b38810831aae26c5b77d774adb2ad",
+      "shot": "S03"
+    },
+    "0238": {
+      "bytes": 6851588,
+      "camera": "S03 / Crossing",
+      "frame": 238,
+      "idat_sha256": "40a29a7a90812d0eb06cc300b35155ffd3b7488b6b9fef24365b423bcacad1bc",
+      "path": "S03/MR_0238.png",
+      "seconds": 23.796,
+      "sha256": "adae2e90dc47471f735ae49a47a60fa754888aefa725f3d61445187d8a66c8d0",
+      "shot": "S03"
+    },
+    "0239": {
+      "bytes": 6849360,
+      "camera": "S03 / Crossing",
+      "frame": 239,
+      "idat_sha256": "6132e71488340af5ae07a7ccb06df37704c964fb2c1d527825789d5e84d32180",
+      "path": "S03/MR_0239.png",
+      "seconds": 25.063,
+      "sha256": "44453590b2fe4a08c59bd03f66ebc1928b7b7ff411785a7e93a3cba3b48ba930",
+      "shot": "S03"
+    },
+    "0240": {
+      "bytes": 6851299,
+      "camera": "S03 / Crossing",
+      "frame": 240,
+      "idat_sha256": "57d0ecf9b01da2bab6074b82fd0a010a965bf4c146aefe94b870ab886a71da9c",
+      "path": "S03/MR_0240.png",
+      "seconds": 23.953,
+      "sha256": "d96d0f494c7838f63c0b3f86174329a2edb805d78807d00f054e37ff265d0410",
+      "shot": "S03"
+    },
+    "0241": {
+      "bytes": 6850907,
+      "camera": "S03 / Crossing",
+      "frame": 241,
+      "idat_sha256": "a21aa7563889981830e7b017c340b0da4bad7e6dd9e37424433d290eb59c7fb2",
+      "path": "S03/MR_0241.png",
+      "seconds": 23.563,
+      "sha256": "998ac9a54f516cdb053a8988d3d6bf2d93689de362a5a896539bc02d8563250d",
+      "shot": "S03"
+    },
+    "0242": {
+      "bytes": 6849647,
+      "camera": "S03 / Crossing",
+      "frame": 242,
+      "idat_sha256": "482d29596d24dcbd645417d563c7117336be290c3999ca0180dac4ef7af3f39a",
+      "path": "S03/MR_0242.png",
+      "seconds": 23.907,
+      "sha256": "cd719ed563d432b68e17cdcad8995c57e2502d4ec5d327c2937b4e4ff91bfdaf",
+      "shot": "S03"
+    },
+    "0243": {
+      "bytes": 6848571,
+      "camera": "S03 / Crossing",
+      "frame": 243,
+      "idat_sha256": "2b9624eff64cda1140ca2f24c6322ceda0a07854ef6f5867b747a492ffac3849",
+      "path": "S03/MR_0243.png",
+      "seconds": 23.891,
+      "sha256": "77d44b1cfa0589b3e49b7711447d228447e538cb5565e1457b94a4f41a099485",
+      "shot": "S03"
+    },
+    "0244": {
+      "bytes": 6851943,
+      "camera": "S03 / Crossing",
+      "frame": 244,
+      "idat_sha256": "01bce56093dc0c1e7589e7e21c7069d765ebb0af5a41e01756ab91310e08f6fd",
+      "path": "S03/MR_0244.png",
+      "seconds": 24.031,
+      "sha256": "c7d5d17c01662d415e6ba0745bdaa9d0065f769efeecdec039053bacb45cea24",
+      "shot": "S03"
+    },
+    "0245": {
+      "bytes": 6852699,
+      "camera": "S03 / Crossing",
+      "frame": 245,
+      "idat_sha256": "7eb3ec93ed645cd9363d2c1c95c5c5857aa833a4a43b188d12e41a52a192d0ea",
+      "path": "S03/MR_0245.png",
+      "seconds": 23.984,
+      "sha256": "236ecadb4898f2ea84770e79c6a98675720c61e31a4ff8f10054420723bee4dc",
+      "shot": "S03"
+    },
+    "0246": {
+      "bytes": 6854488,
+      "camera": "S03 / Crossing",
+      "frame": 246,
+      "idat_sha256": "3002c536874e7e6d2e72853c1ebfb8a32669ffbf71f081aa8c3ed050254776d2",
+      "path": "S03/MR_0246.png",
+      "seconds": 24.203,
+      "sha256": "53b83b92b70aaa2e55c078e52a2ab8291839e72e41010bc4246d082a847c7905",
+      "shot": "S03"
+    },
+    "0247": {
+      "bytes": 6856400,
+      "camera": "S03 / Crossing",
+      "frame": 247,
+      "idat_sha256": "dac5c624b8730a3a53ae0c3d5ba021e1dc3a9fe5f076e1300676eff436fcefa3",
+      "path": "S03/MR_0247.png",
+      "seconds": 23.828,
+      "sha256": "bbe4bdc2a8a6ddc72c02b5e50df5465321b4d6dd8f84870101e6fd801f04553d",
+      "shot": "S03"
+    },
+    "0248": {
+      "bytes": 6856560,
+      "camera": "S03 / Crossing",
+      "frame": 248,
+      "idat_sha256": "cc96867038e6294fff7351ba3babf187d69fe0b368ee6c09de5eccac5f664ca1",
+      "path": "S03/MR_0248.png",
+      "seconds": 23.89,
+      "sha256": "ae834c35ca0334ebc3c4a9b2d5e880543d9254f181558b7c590d761f57c2e340",
+      "shot": "S03"
+    },
+    "0249": {
+      "bytes": 6862398,
+      "camera": "S03 / Crossing",
+      "frame": 249,
+      "idat_sha256": "28b56700875012abb44f85581adbde61e93ddd88630fad5d1e7b4d0e8fabbad2",
+      "path": "S03/MR_0249.png",
+      "seconds": 23.781,
+      "sha256": "a46a88b8947df3e3c2b7b35ba9086968137521c89bcd7ffe46ace18cebc026e0",
+      "shot": "S03"
+    },
+    "0250": {
+      "bytes": 6863351,
+      "camera": "S03 / Crossing",
+      "frame": 250,
+      "idat_sha256": "697aa3a2da62c97a338095eb199446ff4919988d4e6a8d5910ea95e9b09324ae",
+      "path": "S03/MR_0250.png",
+      "seconds": 23.985,
+      "sha256": "c8605839ce70129c46a8ae1868a8049372856e40b51d4b587532c8b0d6ed455f",
+      "shot": "S03"
+    },
+    "0251": {
+      "bytes": 6862722,
+      "camera": "S03 / Crossing",
+      "frame": 251,
+      "idat_sha256": "7993491d3edf7592ddd0321df78e65fcf38ef811627957917e2cf8acd684e05b",
+      "path": "S03/MR_0251.png",
+      "seconds": 22.75,
+      "sha256": "b399c864e7b31e96fb75792576e2c9c85d51204de2141199e9f9c7029fe2238c",
+      "shot": "S03"
+    },
+    "0252": {
+      "bytes": 6866150,
+      "camera": "S03 / Crossing",
+      "frame": 252,
+      "idat_sha256": "96e0489de254423448c5a38778bc1e107e274c06cfbe5061f62e5686d3f3da86",
+      "path": "S03/MR_0252.png",
+      "seconds": 22.797,
+      "sha256": "6e8fba90dd60442928ec94d5e9b0f9f562f4cd51889048cac09fa93f00650c56",
+      "shot": "S03"
+    },
+    "0253": {
+      "bytes": 6862545,
+      "camera": "S03 / Crossing",
+      "frame": 253,
+      "idat_sha256": "2c1942100e584842f2b484df3127689d537491e9e7e0f039c5e20fabd3ccb0f7",
+      "path": "S03/MR_0253.png",
+      "seconds": 22.25,
+      "sha256": "a14fe825fa0bdb16f85a30053347ef53faa7416916dfd52d5487899776baad88",
+      "shot": "S03"
+    },
+    "0254": {
+      "bytes": 6855149,
+      "camera": "S03 / Crossing",
+      "frame": 254,
+      "idat_sha256": "78cf9795dd00a27c2122c0dccecc3cbec8a3d775f2c4d9e88fafc4f6b721b978",
+      "path": "S03/MR_0254.png",
+      "seconds": 22.156,
+      "sha256": "e4ebbfe049ddbca6a02a5f013d047fae986b91bc4ec2bb13cb73e93ba8438104",
+      "shot": "S03"
+    },
+    "0255": {
+      "bytes": 6842998,
+      "camera": "S03 / Crossing",
+      "frame": 255,
+      "idat_sha256": "865d814ac95a14efe952ecdd3836b4e2b73c2b813c043be4ff79a5bdc0199f24",
+      "path": "S03/MR_0255.png",
+      "seconds": 22.109,
+      "sha256": "fe578704098c3315ed2f2a372f673c37bd38efddcaa8cc4308bd6b67c509e0d7",
+      "shot": "S03"
+    },
+    "0256": {
+      "bytes": 6832654,
+      "camera": "S03 / Crossing",
+      "frame": 256,
+      "idat_sha256": "79860608c211887f4adca86a0119572fc300e3981b6742e68fee2ff421bc9cce",
+      "path": "S03/MR_0256.png",
+      "seconds": 22.859,
+      "sha256": "f135eb6d227b0b1035971f74b71d1094b7acc288db2de3047cf42616048c2852",
+      "shot": "S03"
+    },
+    "0257": {
+      "bytes": 6822252,
+      "camera": "S03 / Crossing",
+      "frame": 257,
+      "idat_sha256": "da1e91a228ae2ad7a78bf8c41c83c75333669bd903dd0c9a65ced6bb0ca74197",
+      "path": "S03/MR_0257.png",
+      "seconds": 22.265,
+      "sha256": "cf3f14d40a417509de137f21c4d921ee91505ce0e55be46371fbe53ecdcd55c2",
+      "shot": "S03"
+    },
+    "0258": {
+      "bytes": 6809849,
+      "camera": "S03 / Crossing",
+      "frame": 258,
+      "idat_sha256": "38ef08db3d8e5b62fd28f55b578d33adbf8b00cad62e40ca5e8de7df305b056b",
+      "path": "S03/MR_0258.png",
+      "seconds": 22.25,
+      "sha256": "b9eaa3e20f36d1a909ab3e604b8d7be750730e02e8c9c96a6b2193a7a1394d3e",
+      "shot": "S03"
+    },
+    "0259": {
+      "bytes": 6794018,
+      "camera": "S03 / Crossing",
+      "frame": 259,
+      "idat_sha256": "b3fc810dfddeadc62d75471c92c347e907fa8ade996c7c3aca9bc3a0ba5e22b2",
+      "path": "S03/MR_0259.png",
+      "seconds": 22.375,
+      "sha256": "66bdffeba7e15cde7e1b513b4335333f81b0f0adc3caddf49258387e1c14c91f",
+      "shot": "S03"
+    },
+    "0260": {
+      "bytes": 6780079,
+      "camera": "S03 / Crossing",
+      "frame": 260,
+      "idat_sha256": "43019d1b0c4ff9c0766b24d2142c4346f5207c4baf933246b40525e4f0f79036",
+      "path": "S03/MR_0260.png",
+      "seconds": 22.735,
+      "sha256": "ce9c177fc30b77fa6c305eb5642391ec512c375d6488fc1f613c4f3ce18127d5",
+      "shot": "S03"
+    },
+    "0261": {
+      "bytes": 6767135,
+      "camera": "S03 / Crossing",
+      "frame": 261,
+      "idat_sha256": "f2541bf5815d465bf70b4a4ae14e99773f678ac53c4377fdf10df154a8456b7f",
+      "path": "S03/MR_0261.png",
+      "seconds": 22.125,
+      "sha256": "6140f2a18458539c131eb868214040894fac4140fea0e242ba8171116d14a4c9",
+      "shot": "S03"
+    },
+    "0262": {
+      "bytes": 6754124,
+      "camera": "S03 / Crossing",
+      "frame": 262,
+      "idat_sha256": "cddcada01cd6c3a7d67b1f886acc0dd6e5cde6958df435c813eddb5da6e64ce1",
+      "path": "S03/MR_0262.png",
+      "seconds": 22.468,
+      "sha256": "ce878b94bedb9bb69b76cc0e0a5dfd383babf9f090769d81a787f50636a1429e",
+      "shot": "S03"
+    },
+    "0263": {
+      "bytes": 6742738,
+      "camera": "S03 / Crossing",
+      "frame": 263,
+      "idat_sha256": "744bdfb6249bfefec34e8e28123c946ed143fe964699cdcab350af3f779556fb",
+      "path": "S03/MR_0263.png",
+      "seconds": 22.031,
+      "sha256": "eabb01b95e97323423de0484196a50dbe86ae4787693376f7ed0501bc64d2ce8",
+      "shot": "S03"
+    },
+    "0264": {
+      "bytes": 6730291,
+      "camera": "S03 / Crossing",
+      "frame": 264,
+      "idat_sha256": "055109bf3f06f813b7c2720f6d6028ee2dd9f8e93884c3503082c3dca067598e",
+      "path": "S03/MR_0264.png",
+      "seconds": 22.312,
+      "sha256": "edd8ffea824dec3ad145413a66178430743e7626463162f4dbf125d838e1a6d4",
+      "shot": "S03"
+    },
+    "0265": {
+      "bytes": 6985563,
+      "camera": "S04 / Salute",
+      "frame": 265,
+      "idat_sha256": "77167a6d4b569619113b8be94a23423dd3bda79cd13816ad816ef9174108a227",
+      "path": "S04/MR_0265.png",
+      "seconds": 21.375,
+      "sha256": "c6421159e3a6f5c860ab0d2f88c987542f14f98df3257b079c8668c7df519400",
+      "shot": "S04"
+    },
+    "0266": {
+      "bytes": 6985202,
+      "camera": "S04 / Salute",
+      "frame": 266,
+      "idat_sha256": "95e98e17666dd6016b752ffbaa343781304d45b58683d4f4cab58753585633bf",
+      "path": "S04/MR_0266.png",
+      "seconds": 21.859,
+      "sha256": "2c5a56ed14800303a31411c51a676d8159bd4382069dca9611d2d01077dead61",
+      "shot": "S04"
+    },
+    "0267": {
+      "bytes": 6989058,
+      "camera": "S04 / Salute",
+      "frame": 267,
+      "idat_sha256": "2d973f02a515122cf1c14db51cea66bcbacb7b930e9b2d48c9b790a0d6c2ee0f",
+      "path": "S04/MR_0267.png",
+      "seconds": 22.188,
+      "sha256": "cb111ca0fff6b63704b1a6f1284884c9ceaaf1f3f78a1a2d73f096c0047bc1d1",
+      "shot": "S04"
+    },
+    "0268": {
+      "bytes": 6984230,
+      "camera": "S04 / Salute",
+      "frame": 268,
+      "idat_sha256": "007ffa4da1012a72b475b744ca96d5aa06769253c402342f58702760e06ddc59",
+      "path": "S04/MR_0268.png",
+      "seconds": 21.25,
+      "sha256": "776cb93655f0531918ef6447061eba4b292739281b22ea152559e233e52f02a8",
+      "shot": "S04"
+    },
+    "0269": {
+      "bytes": 6974830,
+      "camera": "S04 / Salute",
+      "frame": 269,
+      "idat_sha256": "ab254f0934962052cfeb3b58fc62b0bfc3160ec5c9c63c4d4a64f730504d0c53",
+      "path": "S04/MR_0269.png",
+      "seconds": 21.687,
+      "sha256": "686256bbe9ca7242af4459fde713e2106a5f8e51db6b22a77d7954e451f60787",
+      "shot": "S04"
+    },
+    "0270": {
+      "bytes": 6965292,
+      "camera": "S04 / Salute",
+      "frame": 270,
+      "idat_sha256": "1a1b03bc590937795dbdb70beafe41aef67ecca4ca387f50ac3f074e3cc0d4c7",
+      "path": "S04/MR_0270.png",
+      "seconds": 21.687,
+      "sha256": "2e412dc2871ce980ff47acc59c6638b0859c38be5ff383adaed23f4e200d091a",
+      "shot": "S04"
+    },
+    "0271": {
+      "bytes": 6942896,
+      "camera": "S04 / Salute",
+      "frame": 271,
+      "idat_sha256": "1a89c0851053973834d6acce36a4ebf13e0a82fa8e0ed0ef2084238d334cf78e",
+      "path": "S04/MR_0271.png",
+      "seconds": 21.016,
+      "sha256": "cc62db27d3d8244fc66cf41d69e83b1fdaeb5ad4d996db6f2aaecff2c27eba17",
+      "shot": "S04"
+    },
+    "0272": {
+      "bytes": 6931842,
+      "camera": "S04 / Salute",
+      "frame": 272,
+      "idat_sha256": "5bf5486e765edba9d9740a465130216da676232c7aab53646f3ed5ba61d3bf3f",
+      "path": "S04/MR_0272.png",
+      "seconds": 22.078,
+      "sha256": "99175a371578794983fcd1706ec6de807bbd74dc63a36f73f3f54b3c6a03d063",
+      "shot": "S04"
+    },
+    "0273": {
+      "bytes": 6925573,
+      "camera": "S04 / Salute",
+      "frame": 273,
+      "idat_sha256": "f699cd64749b27eb3a26f59589306620b0cf42aa216035813968edf26d117092",
+      "path": "S04/MR_0273.png",
+      "seconds": 21.75,
+      "sha256": "41678c4237e4d98eb1dc8d9d1c922297575bf733d902d465bbda74ab8b270cfd",
+      "shot": "S04"
+    },
+    "0274": {
+      "bytes": 6938019,
+      "camera": "S04 / Salute",
+      "frame": 274,
+      "idat_sha256": "1c1970f9be69bdf3006c1d4f005662614ba1e8126c74be517faecd77a67cf9ea",
+      "path": "S04/MR_0274.png",
+      "seconds": 20.812,
+      "sha256": "070d23acb0dcd35df09477926c613218de8d9ffe846ceb58ff085bcaa367d7e2",
+      "shot": "S04"
+    },
+    "0275": {
+      "bytes": 6944839,
+      "camera": "S04 / Salute",
+      "frame": 275,
+      "idat_sha256": "67f810a25c97fff82547e1608cf9fb94d9614ed3ab180a459f9571b35c215c2c",
+      "path": "S04/MR_0275.png",
+      "seconds": 20.922,
+      "sha256": "0304ff6700ca541531de85b99e06ca33db5eb839543af6bddb1c911c4c2feae6",
+      "shot": "S04"
+    },
+    "0276": {
+      "bytes": 6946741,
+      "camera": "S04 / Salute",
+      "frame": 276,
+      "idat_sha256": "934b5c3594251b0aff6c0a4e4665091c61cbcf4787f608d4ce1df343910dd222",
+      "path": "S04/MR_0276.png",
+      "seconds": 21.516,
+      "sha256": "abc36955442b7536a551c6e1bf1387646998a8441e366dd466cdbb7008d9f303",
+      "shot": "S04"
+    },
+    "0277": {
+      "bytes": 6948373,
+      "camera": "S04 / Salute",
+      "frame": 277,
+      "idat_sha256": "89ec0e2b7ee1b77ca7f3f8b9a346108b1d588479da1ddfc015df732f6dba48f7",
+      "path": "S04/MR_0277.png",
+      "seconds": 21.532,
+      "sha256": "7a59fa74b5f842c67578b31af776e012088a921beb17884ab5f64a1f9efce04c",
+      "shot": "S04"
+    },
+    "0278": {
+      "bytes": 6936481,
+      "camera": "S04 / Salute",
+      "frame": 278,
+      "idat_sha256": "6cbb1573701cf20267bc3636d857f8c42ad98f93586d12f6f22e43f4a62080ac",
+      "path": "S04/MR_0278.png",
+      "seconds": 20.688,
+      "sha256": "9f47f5fe4fc95a0bc48b401efcaf3adbe51f77749c32c0e585d8003c48e3442d",
+      "shot": "S04"
+    },
+    "0279": {
+      "bytes": 6916781,
+      "camera": "S04 / Salute",
+      "frame": 279,
+      "idat_sha256": "6747d41a248d8507ccc2da0a04053d8df56ceea14ee8f9c8cdcb90800a146290",
+      "path": "S04/MR_0279.png",
+      "seconds": 20.907,
+      "sha256": "c82dadf51087f8b023446c4b8d78b9e3760e6aec34944f4a7c9a6cce9b3a633c",
+      "shot": "S04"
+    },
+    "0280": {
+      "bytes": 6900859,
+      "camera": "S04 / Salute",
+      "frame": 280,
+      "idat_sha256": "911b61b8d254508a2185761b4c121dbfb2a2a0fdd0ddd616792080b2b9026f90",
+      "path": "S04/MR_0280.png",
+      "seconds": 20.766,
+      "sha256": "b25ce65885431db69f24cce3507afc4a5697892254f28ad85fcdf52478d5c709",
+      "shot": "S04"
+    },
+    "0281": {
+      "bytes": 6886127,
+      "camera": "S04 / Salute",
+      "frame": 281,
+      "idat_sha256": "352bce54bcd8e3c4fd3c86e9c0d3c30c0c26da4c86a7f9b89497c7c697668167",
+      "path": "S04/MR_0281.png",
+      "seconds": 20.094,
+      "sha256": "3c449197411056f664dc1cb0dbb36ca0e4bbf18a68845fac856b34645e8b557d",
+      "shot": "S04"
+    },
+    "0282": {
+      "bytes": 6879740,
+      "camera": "S04 / Salute",
+      "frame": 282,
+      "idat_sha256": "e0378e31833f7efd807327a2ebd84cacdfc3d4e2fd6c63934a04a64ccd555584",
+      "path": "S04/MR_0282.png",
+      "seconds": 20.125,
+      "sha256": "7ac179dc5a7900bce46c1d41818a270ee3a4d6341012ee382ca89fb410a457f8",
+      "shot": "S04"
+    },
+    "0283": {
+      "bytes": 6859312,
+      "camera": "S04 / Salute",
+      "frame": 283,
+      "idat_sha256": "136415883ef36c24c0b80ee6a6cc1e9276c0b0f9db41c8bb62d8e82817572550",
+      "path": "S04/MR_0283.png",
+      "seconds": 20.438,
+      "sha256": "02c5b8a1fed7fc6660a2722747590ee3ffdf60f5caf02d44487e88cdcf02fd24",
+      "shot": "S04"
+    },
+    "0284": {
+      "bytes": 6838645,
+      "camera": "S04 / Salute",
+      "frame": 284,
+      "idat_sha256": "ae3c01f93d0bfc6a67caf8457fac2232ea20be3ac7ab5cd514e62d133656f605",
+      "path": "S04/MR_0284.png",
+      "seconds": 19.875,
+      "sha256": "6a96777a8a68709cd2885aae683f356d34c21abdeb02ecaa89e6228a74ea1050",
+      "shot": "S04"
+    },
+    "0285": {
+      "bytes": 6836154,
+      "camera": "S04 / Salute",
+      "frame": 285,
+      "idat_sha256": "2204f255e226cd10635e47397f3322e35ecf60e91f6594c3431efb8c7eea9ec6",
+      "path": "S04/MR_0285.png",
+      "seconds": 20.828,
+      "sha256": "c49b5583bb229a01581aa4726a09954d09d1fb899fe16210b2bbe9c9397856ce",
+      "shot": "S04"
+    },
+    "0286": {
+      "bytes": 6800970,
+      "camera": "S04 / Salute",
+      "frame": 286,
+      "idat_sha256": "4a58860cfe747a72ab5f92ec91c0a0e96bb080731b5b3a533541e1222db711e2",
+      "path": "S04/MR_0286.png",
+      "seconds": 19.594,
+      "sha256": "5292a34d57182bc852838c3ed8f76c1caad09dd56c3e752c8111957ee6851979",
+      "shot": "S04"
+    },
+    "0287": {
+      "bytes": 6773087,
+      "camera": "S04 / Salute",
+      "frame": 287,
+      "idat_sha256": "8eb672a1c1b7c8f91e587b3732167eab41d95fd7a40100be96af69671f6b8e5d",
+      "path": "S04/MR_0287.png",
+      "seconds": 19.407,
+      "sha256": "374a28b585cb8f12dbade48423460ee5cc26939ddd0e7d2ee18784eb038f3769",
+      "shot": "S04"
+    },
+    "0288": {
+      "bytes": 6752236,
+      "camera": "S04 / Salute",
+      "frame": 288,
+      "idat_sha256": "01e823e7c0f52ec5907db1406da35a0145b4d31184796141bc55f8ee691d3db4",
+      "path": "S04/MR_0288.png",
+      "seconds": 19.203,
+      "sha256": "90f72f5653631c2ad82cde02e8de82ae99f8d05ad7832c70d3c0497484d3b343",
+      "shot": "S04"
+    },
+    "0289": {
+      "bytes": 6735880,
+      "camera": "S04 / Salute",
+      "frame": 289,
+      "idat_sha256": "98eda44f788e0a569f2642bd40cef6a49090f158fedd7e144948e5e80b7bd84d",
+      "path": "S04/MR_0289.png",
+      "seconds": 19.891,
+      "sha256": "0cba199567d5df871cec8b500531aa75b2a736ba64bb72d86ce55693dc5c8c10",
+      "shot": "S04"
+    },
+    "0290": {
+      "bytes": 6713719,
+      "camera": "S04 / Salute",
+      "frame": 290,
+      "idat_sha256": "1e50a18f11746b1c6bf469f309b664ee420dbea119c0db78667859c806a3b4df",
+      "path": "S04/MR_0290.png",
+      "seconds": 18.328,
+      "sha256": "c34d2d45a983264f793df2218bc24f7ea395ecb845bb23b9a07ded0bdb15b451",
+      "shot": "S04"
+    },
+    "0291": {
+      "bytes": 6695344,
+      "camera": "S04 / Salute",
+      "frame": 291,
+      "idat_sha256": "73ac5d15b87c4dde8046759a27c3945c6e668c2a75a32fbdb35fe8b768d102e5",
+      "path": "S04/MR_0291.png",
+      "seconds": 18.328,
+      "sha256": "2ec0ffdc7925024494e7e128ee7ece14a965fefc3d5bf28fb8584f013e3c9a35",
+      "shot": "S04"
+    },
+    "0292": {
+      "bytes": 6682444,
+      "camera": "S04 / Salute",
+      "frame": 292,
+      "idat_sha256": "4be95b5baf1a43269132b7a3a141b99d85cb574ff70c0c4550255383be9af55b",
+      "path": "S04/MR_0292.png",
+      "seconds": 17.937,
+      "sha256": "4cedf3b208abe70b92a9a243d50bfd44e6bb62b85d326ed1bfd823fdaccd6ec3",
+      "shot": "S04"
+    },
+    "0293": {
+      "bytes": 6660747,
+      "camera": "S04 / Salute",
+      "frame": 293,
+      "idat_sha256": "293b9084db2b92e018787f73b5774433f8e0273975fc1da441dc24d8837c676e",
+      "path": "S04/MR_0293.png",
+      "seconds": 17.703,
+      "sha256": "fd0e49126f6bd6b4361bd265f6eb14310f57e0cfdf250082d6a4b6ca537058a5",
+      "shot": "S04"
+    },
+    "0294": {
+      "bytes": 6652284,
+      "camera": "S04 / Salute",
+      "frame": 294,
+      "idat_sha256": "51004cce833cca34968714682269e49f292da5ceae82577d8e52bfb910add586",
+      "path": "S04/MR_0294.png",
+      "seconds": 17.531,
+      "sha256": "cd20e8d745a262fbf06d34be4dcc0951b15ca5a655d98b455c1f64c20ceb88fd",
+      "shot": "S04"
+    },
+    "0295": {
+      "bytes": 6651203,
+      "camera": "S04 / Salute",
+      "frame": 295,
+      "idat_sha256": "bf755a962ae62cfd6dd5abc846a5ef3684da1d693d2baa0cb163898c53e22e08",
+      "path": "S04/MR_0295.png",
+      "seconds": 18.078,
+      "sha256": "c24710a1f732c91e0bb277af895703c7c30de0a67a2268c2d83b4bacc992ef49",
+      "shot": "S04"
+    },
+    "0296": {
+      "bytes": 6642065,
+      "camera": "S04 / Salute",
+      "frame": 296,
+      "idat_sha256": "1c71cc6423d926e21d38e6ba61123e73c2a736aaf11757a8372a4601b890f079",
+      "path": "S04/MR_0296.png",
+      "seconds": 18.0,
+      "sha256": "8cea62ef3467ab94f397e70320f4773d7c5a88d29ae0e00d1b10d91eefd011d8",
+      "shot": "S04"
+    },
+    "0297": {
+      "bytes": 6617478,
+      "camera": "S04 / Salute",
+      "frame": 297,
+      "idat_sha256": "21f5ae7a7c4d882604947d1c98f5be4f249e70dec5cdc61fc75f8e7e2ab35d66",
+      "path": "S04/MR_0297.png",
+      "seconds": 17.922,
+      "sha256": "73f6466feb29e77c265d053b05360f60ac49e2010b1886e050f38639c27bf8ac",
+      "shot": "S04"
+    },
+    "0298": {
+      "bytes": 6601119,
+      "camera": "S04 / Salute",
+      "frame": 298,
+      "idat_sha256": "96ccf98b7b8167554ca7d4c4ac09edf604481779b16b3602d3b0ea2e168d893f",
+      "path": "S04/MR_0298.png",
+      "seconds": 17.704,
+      "sha256": "9f23c0bd0a4e04ef16263f5074305af0eef05b11369c63b17551e3a657e16578",
+      "shot": "S04"
+    },
+    "0299": {
+      "bytes": 6581309,
+      "camera": "S04 / Salute",
+      "frame": 299,
+      "idat_sha256": "0f6ecab25c5da7bbad911837ea500d6d8083410c9d76e8109e89cb7dafca6d43",
+      "path": "S04/MR_0299.png",
+      "seconds": 17.437,
+      "sha256": "ad255875aced0f2d4593277fffda7f7f6bcb68ee6e627336e4459131c6e47d7d",
+      "shot": "S04"
+    },
+    "0300": {
+      "bytes": 6569659,
+      "camera": "S04 / Salute",
+      "frame": 300,
+      "idat_sha256": "9445b07b3c33f7362d6a451bec28eee35c52b2e755fef71b2db890644f01f641",
+      "path": "S04/MR_0300.png",
+      "seconds": 17.937,
+      "sha256": "153d3af78fe0831363d7a3a842b743568c404be9463e45216318420cfed0254b",
+      "shot": "S04"
+    },
+    "0301": {
+      "bytes": 6557012,
+      "camera": "S04 / Salute",
+      "frame": 301,
+      "idat_sha256": "a534fbb29b176808f0cd78ab5432bebc1f633506a858aa5093a2fc39b78edd5f",
+      "path": "S04/MR_0301.png",
+      "seconds": 17.75,
+      "sha256": "2367468c82d6b15a3b0aabd89b05f623d0a011b79a1c78b28322e0a4cd8e3a5a",
+      "shot": "S04"
+    },
+    "0302": {
+      "bytes": 6542245,
+      "camera": "S04 / Salute",
+      "frame": 302,
+      "idat_sha256": "e1a3f95873297025c82beaa02b2437c12cc48e153795c8ce0ce3971a48af0e9a",
+      "path": "S04/MR_0302.png",
+      "seconds": 18.5,
+      "sha256": "a773ceaa3d0df99c65fabd439402900317c026577d83f0a6a19a444260236509",
+      "shot": "S04"
+    },
+    "0303": {
+      "bytes": 6525675,
+      "camera": "S04 / Salute",
+      "frame": 303,
+      "idat_sha256": "5553f07ad74e3ec2c57f9a4e08eb8989e45f2f8dd3ae93f9cddaa79081618c3e",
+      "path": "S04/MR_0303.png",
+      "seconds": 17.531,
+      "sha256": "0ffd1e8b543e113cd3dec4c00c93685e8fec091350a0ed87cc362e418f781697",
+      "shot": "S04"
+    },
+    "0304": {
+      "bytes": 6511864,
+      "camera": "S04 / Salute",
+      "frame": 304,
+      "idat_sha256": "b7f443f2078fb9da588bee285a2e6e6d3cd381d27b336b4a054076f9c88eb5f7",
+      "path": "S04/MR_0304.png",
+      "seconds": 17.922,
+      "sha256": "9ea1c602d35fe7ec9562ac8722d291f11ede03671ad59726feac51063f24c081",
+      "shot": "S04"
+    },
+    "0305": {
+      "bytes": 6497495,
+      "camera": "S04 / Salute",
+      "frame": 305,
+      "idat_sha256": "d751aa24dd02489f9ea7c24ba9417d8ab434f80e2efdcd1cd7d6a496cc02a6b9",
+      "path": "S04/MR_0305.png",
+      "seconds": 17.391,
+      "sha256": "a46a5c57b06f107249f62f759ca3040cd3856440d791b025ab2d735abbde90f6",
+      "shot": "S04"
+    },
+    "0306": {
+      "bytes": 6497661,
+      "camera": "S04 / Salute",
+      "frame": 306,
+      "idat_sha256": "1c18b67ecddec2aa368dc016f8ca810d5c65c613c8bf0920f3c32b0bfaf72f33",
+      "path": "S04/MR_0306.png",
+      "seconds": 17.625,
+      "sha256": "044a784cd3b6768b8afcc97a4de1375d63b18675f903f7a6c332ce2cd62259da",
+      "shot": "S04"
+    },
+    "0307": {
+      "bytes": 6505446,
+      "camera": "S04 / Salute",
+      "frame": 307,
+      "idat_sha256": "a7a8f2dd020fff249777aa6506649fb56d34a508a7ad2fa988c9a73a72fba700",
+      "path": "S04/MR_0307.png",
+      "seconds": 17.844,
+      "sha256": "fb32f30dc1c2a98a86ed87a8758f6c9862c422e90105877167c89f171249f4c6",
+      "shot": "S04"
+    },
+    "0308": {
+      "bytes": 6514452,
+      "camera": "S04 / Salute",
+      "frame": 308,
+      "idat_sha256": "cf6186efba09f3580c900812011b20b947bc143d59af5577f79fcab9f446410d",
+      "path": "S04/MR_0308.png",
+      "seconds": 17.813,
+      "sha256": "be3d1159a9bfed15cf580eb2d0732d46cf42670192952e752d8209fd1376e2ee",
+      "shot": "S04"
+    },
+    "0309": {
+      "bytes": 6527430,
+      "camera": "S04 / Salute",
+      "frame": 309,
+      "idat_sha256": "9be1cd4c969ff695ef734af7e75decae7184ecb045fe8b1410c991751ab28c15",
+      "path": "S04/MR_0309.png",
+      "seconds": 18.203,
+      "sha256": "f10f295ffdf5bf662efcc1d90389dbadb13238c9985286b9b1737567347aaf0a",
+      "shot": "S04"
+    },
+    "0310": {
+      "bytes": 6545898,
+      "camera": "S04 / Salute",
+      "frame": 310,
+      "idat_sha256": "e45ba6e2b9dd5b5782ab55aee2cb2b7b13a9dba56ad0475cf587e2e661ed8d0a",
+      "path": "S04/MR_0310.png",
+      "seconds": 17.985,
+      "sha256": "4d63ac962fc557b47ce4b78327ad57b814df35e97c16e5a0701f54727779c021",
+      "shot": "S04"
+    },
+    "0311": {
+      "bytes": 6570248,
+      "camera": "S04 / Salute",
+      "frame": 311,
+      "idat_sha256": "dbfcc8f50d19a95c5d18fa8932238f439d58cd751c81237c2a45582f0e40020d",
+      "path": "S04/MR_0311.png",
+      "seconds": 18.563,
+      "sha256": "48577b77a5924cc6e0f59856c79f24ea1715fb0c49f837a527fa2a052a49f92b",
+      "shot": "S04"
+    },
+    "0312": {
+      "bytes": 6610022,
+      "camera": "S04 / Salute",
+      "frame": 312,
+      "idat_sha256": "1796d5b18c8c71c0ce545054d8fa091c8405f67f3639193902442b67f62188ac",
+      "path": "S04/MR_0312.png",
+      "seconds": 18.891,
+      "sha256": "bdfd682bcca9c0fc93ab35425b31f487fb702507e4a7436dbd243563dae61e94",
+      "shot": "S04"
+    },
+    "0313": {
+      "bytes": 6662824,
+      "camera": "S04 / Salute",
+      "frame": 313,
+      "idat_sha256": "200a0d8357443a82394447c08edca4507b703506a4769fb8b1a49a5e4ec8cb7d",
+      "path": "S04/MR_0313.png",
+      "seconds": 19.234,
+      "sha256": "af3f5a338900b4b3170561a71a9ab6c69001014128c022cd95796eeb5b36355f",
+      "shot": "S04"
+    },
+    "0314": {
+      "bytes": 6711808,
+      "camera": "S04 / Salute",
+      "frame": 314,
+      "idat_sha256": "b9a94d457bc6a5a4b278e189d3ee20872c43e9f87c37b2873aa37e3fbf1e4c09",
+      "path": "S04/MR_0314.png",
+      "seconds": 19.266,
+      "sha256": "ac493a9eb37b175e6b48176442531684832d296fd4230e8524bb61ef9d327c12",
+      "shot": "S04"
+    },
+    "0315": {
+      "bytes": 6768999,
+      "camera": "S04 / Salute",
+      "frame": 315,
+      "idat_sha256": "4f4cec7978c5a340796cfa32cb58a5aaaa993774fbd481ba826fd2bd4cb77d35",
+      "path": "S04/MR_0315.png",
+      "seconds": 19.796,
+      "sha256": "780bf932962d8d6a92020cb7ab69b4bf36333cd52ad117d3ab0e71a5bbb0cf23",
+      "shot": "S04"
+    },
+    "0316": {
+      "bytes": 6830639,
+      "camera": "S04 / Salute",
+      "frame": 316,
+      "idat_sha256": "52e265b88a6d4bf7fa202dd61515497aaa851e2fd22a5ae1c407827853573d90",
+      "path": "S04/MR_0316.png",
+      "seconds": 19.828,
+      "sha256": "5fbd100943fb6ee414e2e8d9350999ca9ad60367a4399cd4482f78085dbfc396",
+      "shot": "S04"
+    },
+    "0317": {
+      "bytes": 6890659,
+      "camera": "S04 / Salute",
+      "frame": 317,
+      "idat_sha256": "61e85c8f2c02be6401f9a1963e4ff7b092f86e808375801263270cf371dc191c",
+      "path": "S04/MR_0317.png",
+      "seconds": 20.579,
+      "sha256": "cb9401dacd275ddfa58f4430a3dbe47c9fc0fbb37e79189049facb02a5a06558",
+      "shot": "S04"
+    },
+    "0318": {
+      "bytes": 6936221,
+      "camera": "S04 / Salute",
+      "frame": 318,
+      "idat_sha256": "f715c7af3b672888fbf3df98c5a0ab9eadc0d3530e92a3c93dbf21c1ddf9a263",
+      "path": "S04/MR_0318.png",
+      "seconds": 20.781,
+      "sha256": "cea9e187e324f9ec2a89750acfede0bc9311cd64a3192fb2a24c6323286a62a6",
+      "shot": "S04"
+    },
+    "0319": {
+      "bytes": 6967973,
+      "camera": "S04 / Salute",
+      "frame": 319,
+      "idat_sha256": "de59cff9c1899a0f88d83ceaea38380cede2e674ab5b78f60b1c1b015e8c31dc",
+      "path": "S04/MR_0319.png",
+      "seconds": 21.422,
+      "sha256": "a6f520dbefa0611f893c630d6cf750a5c407d46d861ef6c5c2328531e902010f",
+      "shot": "S04"
+    },
+    "0320": {
+      "bytes": 6980206,
+      "camera": "S04 / Salute",
+      "frame": 320,
+      "idat_sha256": "41df53bfc31312200576a1db47518e714ab7ec9af13c12c3588a594b10cd427a",
+      "path": "S04/MR_0320.png",
+      "seconds": 22.891,
+      "sha256": "39a6b29a979a0b77fbdff763302ff3f205d6f9090ec417d4b60dbcb4f228828e",
+      "shot": "S04"
+    },
+    "0321": {
+      "bytes": 6978003,
+      "camera": "S04 / Salute",
+      "frame": 321,
+      "idat_sha256": "42d634dae110474e36c7ab3ca1937c12c312cbc5104e72a65a7809c956559dbc",
+      "path": "S04/MR_0321.png",
+      "seconds": 23.016,
+      "sha256": "5cdaaa5dbe72f797a6f34037083d92145df5900eee1d2107038163550a6f688d",
+      "shot": "S04"
+    },
+    "0322": {
+      "bytes": 6978685,
+      "camera": "S04 / Salute",
+      "frame": 322,
+      "idat_sha256": "307e10da20f2d97573124a4bde3e59dfbd53f85cd1c9702d9107e70333ce1a8d",
+      "path": "S04/MR_0322.png",
+      "seconds": 22.0,
+      "sha256": "ec867ce9cfa384a1a6e2f815b179fcbedd80e82cda2f362a77dbd87672b95d79",
+      "shot": "S04"
+    },
+    "0323": {
+      "bytes": 7007297,
+      "camera": "S04 / Salute",
+      "frame": 323,
+      "idat_sha256": "1c5f0605a98ca834284280a68f4ff820c01fcaa72e8f66654ad33bd4ca193520",
+      "path": "S04/MR_0323.png",
+      "seconds": 22.093,
+      "sha256": "eb7d4a01c650347b2c843262b850283c9a761531f268fc7aa1f3cebfa6b24d25",
+      "shot": "S04"
+    },
+    "0324": {
+      "bytes": 7016178,
+      "camera": "S04 / Salute",
+      "frame": 324,
+      "idat_sha256": "8d50386d59c9db35efa113eb7affb2e25d5c62fbb91dc775fc23c3da85ef047e",
+      "path": "S04/MR_0324.png",
+      "seconds": 21.531,
+      "sha256": "6a03794daa6738312b4d5bccd20479b8f59146e1994b22864691dfe8ee3ce7e8",
+      "shot": "S04"
+    },
+    "0325": {
+      "bytes": 7015316,
+      "camera": "S04 / Salute",
+      "frame": 325,
+      "idat_sha256": "1b1725b009c7a60193e165378f4d685b4bd884cab5b62dbc6507f7ef9393d9f7",
+      "path": "S04/MR_0325.png",
+      "seconds": 21.266,
+      "sha256": "e8051ac6e534a583b91662c8f66bbe35434f77fe6e8f390dd00bf30ed850fb9f",
+      "shot": "S04"
+    },
+    "0326": {
+      "bytes": 7005368,
+      "camera": "S04 / Salute",
+      "frame": 326,
+      "idat_sha256": "0d1464fbb24836460ece650c9c6d9a039f8640407ea301fe177378e02539d000",
+      "path": "S04/MR_0326.png",
+      "seconds": 21.235,
+      "sha256": "e320bb399dd10d0a947f43c7f2ebad1fed326e1428835b3efd0e224e8b82f4ad",
+      "shot": "S04"
+    },
+    "0327": {
+      "bytes": 7010572,
+      "camera": "S04 / Salute",
+      "frame": 327,
+      "idat_sha256": "399c5dd1dcc78f78ff26d03a06648771b15ae91ef530eefd2dc9a723cce83273",
+      "path": "S04/MR_0327.png",
+      "seconds": 21.266,
+      "sha256": "f02700b8ba61ee683e22d9a8518c909cd1afa84b9740e7ec7f08254cf67863d4",
+      "shot": "S04"
+    },
+    "0328": {
+      "bytes": 7042082,
+      "camera": "S04 / Salute",
+      "frame": 328,
+      "idat_sha256": "0c2f8d95e7d686b1636aedb4a404e2cf16de70c52c8e3fd25bb7a21d1f2388b9",
+      "path": "S04/MR_0328.png",
+      "seconds": 22.281,
+      "sha256": "4b18e45dddfe688b420a740221a6944c83f7f879f6dec34c2d767df09b273911",
+      "shot": "S04"
+    },
+    "0329": {
+      "bytes": 7055477,
+      "camera": "S04 / Salute",
+      "frame": 329,
+      "idat_sha256": "e858f534babbd6d803186d19342e2638585daeabe4d72e19a3a3414f24e2f668",
+      "path": "S04/MR_0329.png",
+      "seconds": 22.375,
+      "sha256": "92d4ae77831238825e79a8e5889f176d78fd904cdbfd646306240557f5edfa48",
+      "shot": "S04"
+    },
+    "0330": {
+      "bytes": 7062173,
+      "camera": "S04 / Salute",
+      "frame": 330,
+      "idat_sha256": "6595775f34255be611077a07bf184afefd2197321981304c143c1f739eb83574",
+      "path": "S04/MR_0330.png",
+      "seconds": 21.969,
+      "sha256": "877941de4d4b3e9a47047f357189a233a6ad699960ea46d5b929fc10668ca96d",
+      "shot": "S04"
+    },
+    "0331": {
+      "bytes": 7078362,
+      "camera": "S04 / Salute",
+      "frame": 331,
+      "idat_sha256": "636682bf7c05294c5d96d2d6df3a92010262be5fc44f6138d846d31e1ee345b3",
+      "path": "S04/MR_0331.png",
+      "seconds": 21.922,
+      "sha256": "8b55f3dd941072492383f39abd0820c42e4819f9cef4c793c7ef171643c654d3",
+      "shot": "S04"
+    },
+    "0332": {
+      "bytes": 7089884,
+      "camera": "S04 / Salute",
+      "frame": 332,
+      "idat_sha256": "fbaa434336c110ba65458fcc0cf4b5da2856b3126d937c32f9a71691e010504f",
+      "path": "S04/MR_0332.png",
+      "seconds": 21.875,
+      "sha256": "597f4270834009883b2354e9f25137856d37fe5ddd07fdf0a20c7ba8206ce73a",
+      "shot": "S04"
+    },
+    "0333": {
+      "bytes": 7101979,
+      "camera": "S04 / Salute",
+      "frame": 333,
+      "idat_sha256": "83f7b31af83f6348043225650568bf28281d4d8fb7182caa891a80b4b944bfa3",
+      "path": "S04/MR_0333.png",
+      "seconds": 21.344,
+      "sha256": "1c2152c433cedacf66b48582307c728a0c80b097441839f5e7559c7ccd7bc897",
+      "shot": "S04"
+    },
+    "0334": {
+      "bytes": 7120095,
+      "camera": "S04 / Salute",
+      "frame": 334,
+      "idat_sha256": "96f8c04a6dc170bcc2e4d30c3adf1780d787ca2f3a944c67905221bbce04b53d",
+      "path": "S04/MR_0334.png",
+      "seconds": 21.281,
+      "sha256": "2ef5c38365480958eef1bdf31a4599150443cffec7dbbb8934b373942e75b34d",
+      "shot": "S04"
+    },
+    "0335": {
+      "bytes": 7150875,
+      "camera": "S04 / Salute",
+      "frame": 335,
+      "idat_sha256": "f971e540c0018530b283f5a7f628813f5986bc35d0b08d8118ad88f859fbd859",
+      "path": "S04/MR_0335.png",
+      "seconds": 20.953,
+      "sha256": "00394b0e5e5d36a77436431b4532cf574818b9920d5f1fa4dbec785ab67abefb",
+      "shot": "S04"
+    },
+    "0336": {
+      "bytes": 7164720,
+      "camera": "S04 / Salute",
+      "frame": 336,
+      "idat_sha256": "410142036e99e6d19881de3fc4aa5223c9267ff8618cef65933094aa05c39edb",
+      "path": "S04/MR_0336.png",
+      "seconds": 21.109,
+      "sha256": "5af31b53e53ca59cfb4952587846538255eaef42b7d8807582b23a2776291c21",
+      "shot": "S04"
+    },
+    "0337": {
+      "bytes": 7173423,
+      "camera": "S04 / Salute",
+      "frame": 337,
+      "idat_sha256": "d9de95774473f1aa110bb688eca09fc7df45e2fc1a3c6bee4da34a3458d8c347",
+      "path": "S04/MR_0337.png",
+      "seconds": 20.328,
+      "sha256": "dc28a5b7f7b4b2acd936cb2939da4c3655c310107e7bc706f92944e174be5b29",
+      "shot": "S04"
+    },
+    "0338": {
+      "bytes": 7192038,
+      "camera": "S04 / Salute",
+      "frame": 338,
+      "idat_sha256": "53254cdfbfdc96107d900460df783e462ee2f32227749e6a7ff72b26136d7560",
+      "path": "S04/MR_0338.png",
+      "seconds": 20.172,
+      "sha256": "bf26ff7fd901c6ae87bac759502d4e5ec4aade2747215ddb64962b4ab1256c1c",
+      "shot": "S04"
+    },
+    "0339": {
+      "bytes": 7212592,
+      "camera": "S04 / Salute",
+      "frame": 339,
+      "idat_sha256": "a14b95447e4fd2de9283204f35001ebb537db9ce5db3d31bc89ff473f541a076",
+      "path": "S04/MR_0339.png",
+      "seconds": 19.609,
+      "sha256": "d4bacbaf3a5bea53736d8b7db073ac8a106bd6c7e3273fde39f0543f95e0319e",
+      "shot": "S04"
+    },
+    "0340": {
+      "bytes": 7223259,
+      "camera": "S04 / Salute",
+      "frame": 340,
+      "idat_sha256": "2090c5b97e2e0e60d91eda459d960dad8772132ecb0dc62e5f476b5edc3936a7",
+      "path": "S04/MR_0340.png",
+      "seconds": 19.0,
+      "sha256": "563448506581786ef40b585feb7e3ba9111e21890bd0933898088b9354d88de9",
+      "shot": "S04"
+    },
+    "0341": {
+      "bytes": 7232898,
+      "camera": "S04 / Salute",
+      "frame": 341,
+      "idat_sha256": "069ae33f8308736c8bef98ea05f65fd85e8d2c6e0cec2fe7ff9819f148e386a2",
+      "path": "S04/MR_0341.png",
+      "seconds": 18.89,
+      "sha256": "e4f11deaa8a1eb8bd2828577ceedd48b1175b25b28b99ea16bfc642035c0ad8f",
+      "shot": "S04"
+    },
+    "0342": {
+      "bytes": 7241716,
+      "camera": "S04 / Salute",
+      "frame": 342,
+      "idat_sha256": "df9d1043d1fe510e2a79919e226d1254e124b23fcd392ee7934a2fdb3fd0fc7b",
+      "path": "S04/MR_0342.png",
+      "seconds": 19.453,
+      "sha256": "a9ae089c3d9f7fb6e68383dece71ab437a20ed1757054c954c66c6b390ec773a",
+      "shot": "S04"
+    },
+    "0343": {
+      "bytes": 7247718,
+      "camera": "S04 / Salute",
+      "frame": 343,
+      "idat_sha256": "45396871d8672b842d5c26dbcae9e96467533f8923e8409ddce62854b39abc27",
+      "path": "S04/MR_0343.png",
+      "seconds": 19.078,
+      "sha256": "8eddd10339763d5f45db54aef85d1395bd0626c3f39e2e0dd94a8fd7e5a19d0e",
+      "shot": "S04"
+    },
+    "0344": {
+      "bytes": 7246291,
+      "camera": "S04 / Salute",
+      "frame": 344,
+      "idat_sha256": "006a9f6a961bbba0b18cfc7642b88bda091df8cb5f7a385e54b9c80d99f31357",
+      "path": "S04/MR_0344.png",
+      "seconds": 18.985,
+      "sha256": "90bab3f23987ccf0f6e512ea4fe679e85b1b77e47bf44c39b032ccc12a6d669c",
+      "shot": "S04"
+    },
+    "0345": {
+      "bytes": 7243783,
+      "camera": "S04 / Salute",
+      "frame": 345,
+      "idat_sha256": "986a8d83b03850b9c3222175c64c4dadb8d62fcea740f20c24971949a9883fd7",
+      "path": "S04/MR_0345.png",
+      "seconds": 18.609,
+      "sha256": "4a9c5d1d741d8d4b9a311cc9e605d1ba4f9b1565bcd5d776bfa43877d2ba71e9",
+      "shot": "S04"
+    },
+    "0346": {
+      "bytes": 7240127,
+      "camera": "S04 / Salute",
+      "frame": 346,
+      "idat_sha256": "f26aace6b0ac17483693fe055cff6e85540217b596f99fc1ab8b8e75e391bd8a",
+      "path": "S04/MR_0346.png",
+      "seconds": 18.344,
+      "sha256": "f1e5a08a2f18c11ff0355a7482e40656c25d45c792986d866db1a63d4e863a76",
+      "shot": "S04"
+    },
+    "0347": {
+      "bytes": 7229011,
+      "camera": "S04 / Salute",
+      "frame": 347,
+      "idat_sha256": "6b623e5932d01a4c13af71d907751c2abc191ddd5d6270068d7507e20d78f322",
+      "path": "S04/MR_0347.png",
+      "seconds": 18.578,
+      "sha256": "f784700e0cb55dc664d45887d54d4bc5ff0ca393959becdeed676b888e4f6e0c",
+      "shot": "S04"
+    },
+    "0348": {
+      "bytes": 7222450,
+      "camera": "S04 / Salute",
+      "frame": 348,
+      "idat_sha256": "780e4886c499d3a125efb990d528d1d8e5a2d8651bcd7eb5822fa98e4c52f5a5",
+      "path": "S04/MR_0348.png",
+      "seconds": 18.203,
+      "sha256": "16211f91c7edd98c791bddc7fa6c28df7f3196bbd59b721c1c594461971f46b7",
+      "shot": "S04"
+    },
+    "0349": {
+      "bytes": 7214938,
+      "camera": "S04 / Salute",
+      "frame": 349,
+      "idat_sha256": "6e2267b7b4cbdf45bf70b14168b3ec801f1806b48bee6ca5d1b81c572db57d1e",
+      "path": "S04/MR_0349.png",
+      "seconds": 17.5,
+      "sha256": "136aa4d206bc5a2062a29659f7abba253b04c703fd0d82823db393c14a7eec71",
+      "shot": "S04"
+    },
+    "0350": {
+      "bytes": 7204333,
+      "camera": "S04 / Salute",
+      "frame": 350,
+      "idat_sha256": "4dd9ee5c6a5a23e6f623967794448a4efad39a95a028643650a558d04a0be890",
+      "path": "S04/MR_0350.png",
+      "seconds": 17.0,
+      "sha256": "be47834a4cb312518ff0d693efcfd3c740e9a9171701baca61d38115ce7e310c",
+      "shot": "S04"
+    },
+    "0351": {
+      "bytes": 7197684,
+      "camera": "S04 / Salute",
+      "frame": 351,
+      "idat_sha256": "35d01c43dafd7996a4beeb2996814d44c932c8569819e66198ff8a1559ec8367",
+      "path": "S04/MR_0351.png",
+      "seconds": 17.625,
+      "sha256": "c4fa543b6a3552ff28c40f6ceb0344459d04e804e3e08adc83a91d0d8c5cdd9d",
+      "shot": "S04"
+    },
+    "0352": {
+      "bytes": 7189268,
+      "camera": "S04 / Salute",
+      "frame": 352,
+      "idat_sha256": "c4fdaf89527798afd1c02a2ced5a54f974ac89066df4690242290db4af59909f",
+      "path": "S04/MR_0352.png",
+      "seconds": 17.734,
+      "sha256": "567bce3864b417228cb99c9ce6b3b04f9b76382fd3663abd9a88892e42885251",
+      "shot": "S04"
+    },
+    "0353": {
+      "bytes": 7184906,
+      "camera": "S04 / Salute",
+      "frame": 353,
+      "idat_sha256": "8d1205fe00a2d9c4854d284f1eb7e0574d7d62cb3633c9d194d9de3a1f955756",
+      "path": "S04/MR_0353.png",
+      "seconds": 17.641,
+      "sha256": "ae14fe1fb544ac75e4752402c97e3db0d8a10f27f792baa08b4a3c493b69e811",
+      "shot": "S04"
+    },
+    "0354": {
+      "bytes": 7178182,
+      "camera": "S04 / Salute",
+      "frame": 354,
+      "idat_sha256": "7490a6203f3b744afbc493e666806e48347f9ac1747ece9b68e2643e96ccb55f",
+      "path": "S04/MR_0354.png",
+      "seconds": 17.61,
+      "sha256": "ff4301e49c5479b373b698577e01f489eec07ec051ca1acfb647cd0573b2f68c",
+      "shot": "S04"
+    },
+    "0355": {
+      "bytes": 7180697,
+      "camera": "S04 / Salute",
+      "frame": 355,
+      "idat_sha256": "43a3be29fa6fa686d62b4cd68a215ca62a1c1e5cb3ab35270837c793ce9bb4ed",
+      "path": "S04/MR_0355.png",
+      "seconds": 17.5,
+      "sha256": "4e8ff1c3a726645bd25dc8e69fa96c45121434865ae078c3e3519dd71ce6a474",
+      "shot": "S04"
+    },
+    "0356": {
+      "bytes": 7187414,
+      "camera": "S04 / Salute",
+      "frame": 356,
+      "idat_sha256": "7424a8f083cb418a7a724ab0f18a6dfb730847963a5f6198bf24c7735a174c34",
+      "path": "S04/MR_0356.png",
+      "seconds": 16.609,
+      "sha256": "548c0787fd61207ad0d7e6dcd2b6d98460fdc79bc18bcbc037dcbe7c7bbd45e1",
+      "shot": "S04"
+    },
+    "0357": {
+      "bytes": 7185224,
+      "camera": "S04 / Salute",
+      "frame": 357,
+      "idat_sha256": "21bb820c67ea915a61973bce1e28cb9b4b4adb8efe7cbca63bace44f3bd0cf31",
+      "path": "S04/MR_0357.png",
+      "seconds": 16.64,
+      "sha256": "32b86097ac11ae9cd74c89ef76b91bc028bf8e530919eba856b4d37256979e62",
+      "shot": "S04"
+    },
+    "0358": {
+      "bytes": 7188225,
+      "camera": "S04 / Salute",
+      "frame": 358,
+      "idat_sha256": "56b3f30e99e1890899e8b17e84cf91527754adced8a2cfea5de352a83e0d5c35",
+      "path": "S04/MR_0358.png",
+      "seconds": 16.485,
+      "sha256": "49ff1908298412c2ec051eb76216ba7bb997f90f57176d21c8f59c0053378aeb",
+      "shot": "S04"
+    },
+    "0359": {
+      "bytes": 7189374,
+      "camera": "S04 / Salute",
+      "frame": 359,
+      "idat_sha256": "f3df20ffb36540b229bbbc44bed38cfc67a0240c0e26a46f641d02c190e7c4cc",
+      "path": "S04/MR_0359.png",
+      "seconds": 16.204,
+      "sha256": "2be90c8dd0131558beeae1dd9a91b4590d71229fe66dae0587830fd3a7fe5c1d",
+      "shot": "S04"
+    },
+    "0360": {
+      "bytes": 7180150,
+      "camera": "S04 / Salute",
+      "frame": 360,
+      "idat_sha256": "a779c7716450b7a34c9332db6ff72a6771fa3755f9fc7f9b9ec6674702cee64e",
+      "path": "S04/MR_0360.png",
+      "seconds": 16.172,
+      "sha256": "95dd493bd96c3d8b35ddf6f4fc9b4a574742a8aa601670dd695fad4b95b1c595",
+      "shot": "S04"
+    }
+  },
+  "profile": {
+    "backend": "OPTIX",
+    "denoise": "OPENIMAGEDENOISE",
+    "engine": "CYCLES",
+    "look": "AgX - Medium High Contrast",
+    "minimum": 32,
+    "project_sha256": "a2ccdda6c3f8a41133d4ac310b612f7b7e2ee0aefa12170e213d014860e020d7",
+    "raster": [
+      1920,
+      816
+    ],
+    "samples": 96,
+    "shutter": 0.158,
+    "software": "4.5.18 LTS",
+    "threshold": 0.0195,
+    "view": "AgX"
+  }
+}

@@ -1,0 +1,89 @@
+Python 3.12.10
+ffmpeg version 9.0-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+
+blender -t 3 --background --factory-startup --disable-autoexec --python-exit-code 7 --python 01_project/audit.py
+MERIDIAN master ["4.5.18 LTS", "a2ccdda6c3f8a41133d4ac310b612f7b7e2ee0aefa12170e213d014860e020d7"]
+MERIDIAN data {"actions": 41, "armatures": 4, "cameras": 4, "collections": 17, "curves": 233, "images": 0, "libraries": 0, "materials": 83, "meshes": 1003, "objects": 3240, "texts": 0}
+MERIDIAN destination "//..\\04_render\\S01\\MR_####"
+MERIDIAN modifiers ["BEVEL", "SUBSURF", "WEIGHTED_NORMAL"]
+MERIDIAN cast {"A": 27, "B": 27, "G1": 17, "G2": 17}
+MERIDIAN max_errors {"flight_delta_m": 7.633e-06, "grip_delta_m": 1.5282e-05, "reach_delta_m": 4.54e-07, "roll_delta_m": 7.474e-06, "socket_delta_m": 1.5268e-05, "spin_delta_rad": 3.12e-07}
+MERIDIAN vehicle_paths_m {"A": 181.5758, "B": 189.5054}
+MERIDIAN frames {"S01": 84, "S02": 90, "S03": 90, "S04": 96}
+MERIDIAN camera_paths_m {"S01": 30.4542, "S02": 45.7241, "S03": 45.9991, "S04": 63.7018}
+MERIDIAN flight {"lateral_m": 2.0501, "rise_above_chord_m": 0.689766, "samples": 19, "seconds": 0.75, "turns": 1, "whole_film_min_projected_flask_margin": 0.059891}
+MERIDIAN PASS
+
+python 05_edit/verify.py
+PNG16 360 unique compressed payloads 2429727633 bytes
+PRINT 720000 stereo sample pairs, maximum PCM sum error 2
+CONFORM meridian.mp4 range 1 360 decoded_unique 360 ssim_mean 0.992337 ssim_min 0.989592 at 360 pcm_corr 0.9994
+CONFORM S01.mp4 range 1 84 decoded_unique 84 ssim_mean 0.971621 ssim_min 0.964776 at 72 pcm_corr 0.99761
+CONFORM S02.mp4 range 85 174 decoded_unique 90 ssim_mean 0.978335 ssim_min 0.970593 at 174 pcm_corr 0.99765
+CONFORM S03.mp4 range 175 264 decoded_unique 90 ssim_mean 0.974687 ssim_min 0.968 at 198 pcm_corr 0.99688
+CONFORM S04.mp4 range 265 360 decoded_unique 96 ssim_mean 0.973814 ssim_min 0.963999 at 360 pcm_corr 0.99776
+RECHECK log [42, 116, 211, 305] same pixel counts 0
+MERIDIAN MEDIA PASS
+
+ffmpeg -hide_banner -nostdin -i 06_audio/print.wav -af ebur128=peak=true -f null -
+Integrated loudness:
+    I:         -20.2 LUFS
+    Threshold: -30.2 LUFS
+
+  Loudness range:
+    LRA:         4.2 LU
+    Threshold: -40.4 LUFS
+    LRA low:   -22.6 LUFS
+    LRA high:  -18.4 LUFS
+
+  True peak:
+    Peak:       -2.4 dBFS
+
+blender -t 3 --background --factory-startup --disable-autoexec --python-exit-code 7 --python 05_edit/frames.py -- --dest ../repeat --device OPTIX --frames 42 116 211 305
+Rendered independently and verified against 08_preview/repeat.json.
+[
+  {
+    "shot": "S01",
+    "frame": 42,
+    "source_sha256": "23f42a835aae2fa3e052bdd1438ada7d64ab55242ac69c07d6672ec6ef011923",
+    "repeat_sha256": "9481f3d4c6a91d2ea5a81460276a221129a850436b3e185c2803042c8309b77c",
+    "peak": 14,
+    "mse": 0.01806577,
+    "psnr_db": 113.7609,
+    "equal_pixels": false,
+    "equal_png": false
+  },
+  {
+    "shot": "S02",
+    "frame": 116,
+    "source_sha256": "960a06f29cf9c31e4f7fe6dd3d1c604a852d9c7583368764977ee947c0d70693",
+    "repeat_sha256": "9584da0e35fe215e399e1018adc3a380abe1d62561c92156ab7bb6203f2a794d",
+    "peak": 1,
+    "mse": 0.01400697,
+    "psnr_db": 114.86602,
+    "equal_pixels": false,
+    "equal_png": false
+  },
+  {
+    "shot": "S03",
+    "frame": 211,
+    "source_sha256": "943bd5c5f367d4af95eba8b80124cd7571aadbfd6c476bae33a58e085e4031cf",
+    "repeat_sha256": "c74d892dc6b3532b95b67a46999d02dcdbfdd41628f8c07436817bccaab24e6d",
+    "peak": 1,
+    "mse": 0.014441,
+    "psnr_db": 114.73349,
+    "equal_pixels": false,
+    "equal_png": false
+  },
+  {
+    "shot": "S04",
+    "frame": 305,
+    "source_sha256": "a46a5c57b06f107249f62f759ca3040cd3856440d791b025ab2d735abbde90f6",
+    "repeat_sha256": "21c7f5d1eb27c8fd56ee9c3878db64365ac80bd1bc30a6018c10fa4e5650c068",
+    "peak": 28,
+    "mse": 0.02125077,
+    "psnr_db": 113.05572,
+    "equal_pixels": false,
+    "equal_png": false
+  }
+]
